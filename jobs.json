@@ -97,7 +97,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 27 Mar 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350123+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898212+00:00"
   },
   {
     "id": "21fffa4247d005e69edad87a1a1b1cf84a5047c97a7532f20842e57146ba57f9",
@@ -107,7 +107,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 26 Feb 2020 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349868+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898136+00:00"
   },
   {
     "id": "56f4dccafade064a334d56d640b6e66d6a355064a49095f9c36db3014471cbc9",
@@ -117,7 +117,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 26 Aug 2026 08:33:05 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942438+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418789+00:00"
   },
   {
     "id": "683ee972e3850bac8c33f04811dc98d8464c6d95b1b9c5497c8fecfa9a3ed512",
@@ -127,7 +127,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 26 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348744+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897340+00:00"
   },
   {
     "id": "1f8c7e16f35e8327180cb460fb6b65eebf5d14cc065a66dd46f1ae60edac8392",
@@ -147,7 +147,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 26 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941859+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418511+00:00"
   },
   {
     "id": "d2c2bba3ea3e89e4c2a60a13c1b365bf91ad95173d3e9b4f6ccbebec673ddaa8",
@@ -167,7 +167,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 26 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942305+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418854+00:00"
   },
   {
     "id": "7e9149b0881ccda9c395a0ad238de21f38317f96c9faa0564ad1394f0400090c",
@@ -270,16 +270,6 @@
     "fetchedAt": "2026-11-26T01:29:10.312918+00:00"
   },
   {
-    "id": "11a815d90b3043307d537e342ad514fd64aee4bee93fe878536cbc50e17274bb",
-    "title": "NMDC Apprentice Recruitment 2026 Notification Out – Walkin for 247 Trade, Technician & Graduate Apprentice Posts - FreeJobAlert.Com",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRV9IZWRBUUpvR2xLRzJCS0x3UWdDQTdnSERVdXpybVZRcUJFS2xjd3RETEdNamVxSld0YXdfRE1FUXZDQ3RkcFNabGo0aUZTNDV4SktYYkVLc3ZUZm9sQ1ZKdF9OajJyazRwZ2JxTlJrTExWMUhSeERYNVZtdmNua3d0OUVKb0hRdW1Jemt4dTY2Ry1NUjRMMkZ4Xy1Ib2o1QlVFWVVtWQ?oc=5",
-    "description": "NMDC Apprentice Recruitment 2026 Notification Out – Walkin for 247 Trade, Technician & Graduate Apprentice Posts FreeJobAlert.Com",
-    "category": "Apprenticeship",
-    "source": "Google News Apprenticeships",
-    "published": "Wed, 25 Nov 2026 11:11:32 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268866+00:00"
-  },
-  {
     "id": "495eb4ec9ea65deca1caa65c6da91fe0e255f52c846d62524034c6ad7f245c20",
     "title": "EIL Associate Engineer Recruitment 2026 – Apply Online for 87 Posts - FreeJobAlert.Com",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXNxZzQtZlFocHVranFTekFscU04ejNZYl85U09CYXhfWkQ0b01SeWZNeXdZU3E0SzkzM0p5WXRwSERaU3c2MmpacmpJY2xpS0drcFpIY1NsVEcxbV96UGM5azhkZnlTT05FY2cwQkZDcmRXdlBtN09Qd29fdktYRmdnaG1LNlhic2UzeGRB?oc=5",
@@ -360,6 +350,16 @@
     "fetchedAt": "2026-11-27T01:27:12.594907+00:00"
   },
   {
+    "id": "11a815d90b3043307d537e342ad514fd64aee4bee93fe878536cbc50e17274bb",
+    "title": "NMDC Apprentice Recruitment 2026 Notification Out – Walkin for 247 Trade, Technician & Graduate Apprentice Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRV9IZWRBUUpvR2xLRzJCS0x3UWdDQTdnSERVdXpybVZRcUJFS2xjd3RETEdNamVxSld0YXdfRE1FUXZDQ3RkcFNabGo0aUZTNDV4SktYYkVLc3ZUZm9sQ1ZKdF9OajJyazRwZ2JxTlJrTExWMUhSeERYNVZtdmNua3d0OUVKb0hRdW1Jemt4dTY2Ry1NUjRMMkZ4Xy1Ib2o1QlVFWVVtWQ?oc=5",
+    "description": "NMDC Apprentice Recruitment 2026 Notification Out – Walkin for 247 Trade, Technician & Graduate Apprentice Posts FreeJobAlert.Com",
+    "category": "Apprenticeship",
+    "source": "Google News Apprenticeships",
+    "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.871512+00:00"
+  },
+  {
     "id": "0a61db5c605a01d5693dd309d6766b898dc84f0922ad74f1722f567d234069f5",
     "title": "Indian Bank Apprentice Exam Date 2026, Official Scehdule Soon for 1500 Vacancies - Career Power",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiRWc2Q19lQk9qcXZQRGp4ZEpZanlFNjZnUktpUGlHMTVmYzludHVoTlBJaEVMRG1HNDRWMWxEREp2WGZxM0F5Y28zM0VhZVUtYXlwUUdxVk8wVmZJeWtVUlBZQnJyOVpHZE5jRHZ0NkgyQzVXZTV2U1dsYw?oc=5",
@@ -367,7 +367,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268703+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871387+00:00"
   },
   {
     "id": "a4ea014a94f2ae58be23d7e4c332e2bc0633110fd20f1fd856b382bbc3266daf",
@@ -377,7 +377,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267688+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870556+00:00"
   },
   {
     "id": "6bc075c4105bdb7dadb49761edba53b799ceda11502b1972694b67741c1dd331",
@@ -537,7 +537,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 25 Feb 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348904+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897388+00:00"
   },
   {
     "id": "144e902240bf7e426de603eb1ce389347dd6ab8f4f735322599d6a8fe99e6ed8",
@@ -637,7 +637,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 22 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.943085+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419303+00:00"
   },
   {
     "id": "6ef482ef5fe3f2da10bef6532c7b2800c9bb25b5b2014067166457698c12992d",
@@ -727,7 +727,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 21 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350218+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898282+00:00"
   },
   {
     "id": "a30c267cafac15df6f4cfc363ed787d0332085d4d971609fb116e12ea056e99a",
@@ -737,7 +737,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 21 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942545+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418960+00:00"
   },
   {
     "id": "d5ebd8492bc063098e76b9763fa87019d232988922eedc36b2625f69b4d79938",
@@ -747,7 +747,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 21 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942093+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418871+00:00"
   },
   {
     "id": "ec6237a8282bb690c9e29c6db3be30609fa83471337b411059a88e68658096d9",
@@ -777,7 +777,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Wed, 20 May 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267838+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870826+00:00"
   },
   {
     "id": "e4506dbb6f7b8ba0c492f29fa0b3356d1fa1f88d13e09744ef7221992c13e81a",
@@ -787,7 +787,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 20 May 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942117+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418806+00:00"
   },
   {
     "id": "2317c34249217b0f43aad8755d5fe0dd4b2cf232fe67e58316cbf815ca2a204c",
@@ -827,7 +827,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Wed, 19 Feb 2025 05:36:52 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268534+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871234+00:00"
   },
   {
     "id": "7c429d97d6ab655a84f8a9659e098347ef3e0eaa210a8dc0d12bac1a30f2ebba",
@@ -927,7 +927,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941392+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418208+00:00"
   },
   {
     "id": "676289f8c66bfbbf991900df78f2b40c6fa9806057e1f5e6968be9750b1bcc5f",
@@ -937,7 +937,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-11-29T23:39:34.567458+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871657+00:00"
   },
   {
     "id": "ffd41d147b6ead3f3e65286e576f9418f05b1b4c47d41df4c96951679d52540f",
@@ -947,7 +947,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.795086+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.463952+00:00"
   },
   {
     "id": "e5a08545b921a76af05def8c893fc240546d5fa6ed4b0320dfa0c2587a4b835b",
@@ -957,17 +957,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.865207+00:00"
-  },
-  {
-    "id": "bb409fce23a51a88e6547221956b95de02cbff0e4e24eb10c5d493bad3514894",
-    "title": "Bihar Government Jobs 2027: Latest Vacancy, Online Form & Recruitment Updates - Careers360",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3VWFkX1RBM1RWTzVNeGhQbjJKNFZWYm1vTng2NjFjU3ZtYmZNU2NURm52TzUwR0dLLXhVZGl4bTFUOFZUN0FiekxOTGFLVzl0Y1l2MVRkcFVOaVZQS1ZCM3Z0cV8?oc=5",
-    "description": "Bihar Government Jobs 2027: Latest Vacancy, Online Form & Recruitment Updates Careers360",
-    "category": "Government",
-    "source": "Google News Government Jobs",
-    "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.796939+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464010+00:00"
   },
   {
     "id": "2cdc090eac4f3f304c6a5ee7a42e67a1f42619533a6f479454699e3ba56194e8",
@@ -980,16 +970,6 @@
     "fetchedAt": "2026-11-30T18:13:40.971760+00:00"
   },
   {
-    "id": "db6a1396ec6d362c24dc18835d459663c8ad63621c717d7eaab9c4690d24dc5b",
-    "title": "Tamil Nadu Jobs in 2027: TN Government Recruitment Notifications - Careers360",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vTERKeEZ0bC1jckZNbDI3OGY4ZDF1QWhJMlZleHluSXBhd0o3Q3YtUmRSZGdGRTltTW52ODk5SlduQlRJc2NHcGpnTHdac1dmVzJNWVJOWHQ1bVVZbVRibDlzNURSRFhESW9r?oc=5",
-    "description": "Tamil Nadu Jobs in 2027: TN Government Recruitment Notifications Careers360",
-    "category": "Government",
-    "source": "Google News Government Jobs",
-    "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.796986+00:00"
-  },
-  {
     "id": "d8befb460bafe29b55d71dc204d05baa01bc023e9d9dc94f9eed96334391145e",
     "title": "At 12, he cracked IIT-JEE from a farmer’s family in Bihar; at 24, he had a US PhD and Apple internship: The remarkable journey of Satyam Kumar - Education Times",
     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPMjc0RmtaTWJkVUxJVFlnZFVmUmRudTBSamtYX0Jab3BldG1ybFF5LVBVejFBdjFVTjZNdWs4c3pocTNQM2pSUVFaSWpLSUJLYTFEVm82Rkgxbnh3TW85RTFLSHlJWmtzQVZ3Zm44SE5SRFB0Z3BrZ3UzNk9Jc0Zxb3V4c09uaklndVVuTUJELTBkZ3cwZHh6NWdwMjE3QUFpTWlLYzl6dVpiMFQxZ3ZwVGplLU9wMVFkS3Vfd202UEZtem04N0xFc0puSDVPNnJ2ZUtRcHlZTkpJdER2Z2ZrS2ZQeUxzMXpHZkFNc3U3Vzd6US14ZllNX215RTg3NUJCc2hCc25jbTUyUGE0TWZKdHpsMjA4bXVzZ3J5VXRNWEtUSUZ3YlhQWlpacw?oc=5",
@@ -997,7 +977,17 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.943027+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419383+00:00"
+  },
+  {
+    "id": "e81d281c6fd63929dc6dd177617034edf76555fb8cb0ef89769d2aa7f72cd78c",
+    "title": "SJVN Apprentice Recruitment 2026 - Apply Online for 100 Graduate, Diploma and ITI Apprentice Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdy1CUGtHLWF4dHlHTE03dHRkMlZmbzlrcVJtN3ZvRExuVGEtYWFCdmZWSlhOXzFzcEdZX2UwcHBKZHJ3LVRLTW15TVlscFV1UXliLWZCN3lpZkg4LWVoX0RQQTFjNzFJSHQwdWdnQzl3ZzQzdmdsdFRfa1B3M3dOem9zX3NzaGpCalBkd1loNWVYNXZsMGlOOWZvdkwyTFhFbTYyN25oV1FILW8zTXc?oc=5",
+    "description": "SJVN Apprentice Recruitment 2026 - Apply Online for 100 Graduate, Diploma and ITI Apprentice Posts FreeJobAlert.Com",
+    "category": "Apprenticeship",
+    "source": "Google News Apprenticeships",
+    "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.871562+00:00"
   },
   {
     "id": "7790f9d4c98974d486a91a0743209cb8129a5cddbe89749eadbf22cb549a6c25",
@@ -1037,7 +1027,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 18 Nov 2026 05:16:29 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941044+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417926+00:00"
   },
   {
     "id": "844d6c6f7a1ea0aa729f28917dd944337e9d7d4c47513301113bed343ce04528",
@@ -1077,7 +1067,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 18 Mar 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.943052+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419358+00:00"
   },
   {
     "id": "fcb49eca87121bbc031835a7e4cb6139ed2388592921e37a65f88328592b52c1",
@@ -1117,7 +1107,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 17 Mar 2021 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349848+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898084+00:00"
   },
   {
     "id": "df3b248eeb2e7d2d3a751a48cb524abe5b839ed7eda9550c13d0c2e96dce945d",
@@ -1127,7 +1117,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Wed, 17 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268377+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871124+00:00"
   },
   {
     "id": "e284ceca172ce625f7c2e41a8cfa227461b18611e318f88c09a1ed0ec9e11160",
@@ -1147,7 +1137,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 17 Jul 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349006+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897452+00:00"
   },
   {
     "id": "6a67a4c05d067202f0cfa328baa339310ceb75b65e1e59d652bc9bb501cf4804",
@@ -1157,7 +1147,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 17 Jul 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349059+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897558+00:00"
   },
   {
     "id": "9b520bce5aae56bdb01bb7bdfc94b213d4e69a8fb3bdcafea561187fac958e1c",
@@ -1177,7 +1167,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 17 Jan 2024 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348691+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897289+00:00"
   },
   {
     "id": "cfc3c6d975638f9cc2008073ad32f216c3525067a8116b9d92fda8d4bd32da18",
@@ -1187,7 +1177,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 16 Apr 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350241+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898298+00:00"
   },
   {
     "id": "0d5334f516b648dd7063fc6fe024c33e28fbee7ff098e523ec7f552856de4a30",
@@ -1197,7 +1187,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 15 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942355+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418907+00:00"
   },
   {
     "id": "558b8aebedb9a1c662d675c605a36ce495a9721c2b82e58ce5f60e2bf902f34b",
@@ -1207,7 +1197,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 15 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942746+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419127+00:00"
   },
   {
     "id": "d4e7a9068a79f42a299150e6dfb71bfe0a63938dc4281e98b02d06d09507eb5d",
@@ -1227,7 +1217,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942233+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418753+00:00"
   },
   {
     "id": "3fc46cc746ed582fe7d4bb9cd4e3856ea749b9af7ecdda91272f9168d6ef62a0",
@@ -1267,7 +1257,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 13 Aug 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348951+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897404+00:00"
   },
   {
     "id": "0aca9b4b02b2aec2ecb5916756837b6b871b16b49bbe5772eccd4812167eae46",
@@ -1287,7 +1277,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Wed, 12 Feb 2025 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.795696+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464324+00:00"
   },
   {
     "id": "0aaaae450427cae9a875b15ab4e3fd1f7eaef8fe0196e1592f71052c1a060ac8",
@@ -1317,7 +1307,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942873+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419233+00:00"
   },
   {
     "id": "a0f7f84073e5a6ab86e0d7c294734e7ee636403163d8ee519ff2755df55bbe11",
@@ -1327,7 +1317,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Wed, 10 Jun 2026 11:42:15 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.795522+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464233+00:00"
   },
   {
     "id": "e3252d52215c4591e5a2541e949f17a00f67bd32983dfc2a7396e1792160d35d",
@@ -1357,7 +1347,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 10 Dec 2025 22:46:47 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349197+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897684+00:00"
   },
   {
     "id": "68610aaef5c2115ac1bd2fdbfa0df99a28b6273966e259a4225ae0cac8e98f2e",
@@ -1407,7 +1397,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Wed, 07 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942409+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418888+00:00"
   },
   {
     "id": "00a5efbc9ac9119e23b7ca4538c3e45cf83292ac89861843081f00028240f376",
@@ -1427,7 +1417,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 07 Jan 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349219+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897724+00:00"
   },
   {
     "id": "ef40c0f9ac1d13fc11d2d118d1daa70b5a724a78b6d4128f51aa434e4771c59c",
@@ -1470,6 +1460,16 @@
     "fetchedAt": "2026-11-30T18:13:39.883146+00:00"
   },
   {
+    "id": "89f5e674398ab5f0dd01773ae5475d06f89fc7c22d43143d954734cb2c0b3202",
+    "title": "AICTE launches applications for Mitacs Globalink Research Internship 2027; up to 300 Indian students to get .. - ET Education",
+    "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOZlBoa0Nhb0lybVVwRnpXd1pldkZfbGE4bldpSDA2bTlZc3VPQ3IzT1EtYm1UeGV4WVJjNXl0M2t2TF9pM0I0a2Z0NFZ1R0JiN1NGQ2FvTjNiQWFCQVRncldXbzFOQlhmeFpvMGdxd3VRS2hVaF82LXJ1dGVRblpzQ2J3Zm1MLV9NaC1BQllzRE40THU3VFpnZzBSSE9NSkFIRlMzb2ZobTJiQklfZHFPX2U4emRDTmNzamNVN05NUUhhck9XYzhONkxYNXdzODhFUzhtVVVIN1Z3WjhVU2VibzhKczlkT1JaZmtpUksxVTBXMW9HWGNQXzY5RzRSbjhOMHNLaE9xdkhjMEpnLU1wdlptS1d0NERYQ1hlbWk0VXZYWTNDLUlfOEFkUG90ajc5cThBaEc1LS1fYk9jSHZaY9IBxgJBVV95cUxQakpveTJJMWFaUnNGMmc3Rlo0N21GMWlRcC13MWhHNjJ6bUtUcjl2Ym9kMklFeDNmYUhhdUExWFJ3MXFmNlFrUWRjVUZwaFNjS2FVemRZWndObTdCVnNMalppeUd5MEpGN3B1QW50cXNvOUxWc0FSWGYzN0hJb0NLMjFpSjZkSFlySWJzSmc3Z1E5RFZXOTdjaldfbERJeUFXRWRoRjdZYnNDZGFpU1FQaWlJOUE1dUFlYTZkT0RTZFF2Y3lSbG12Z05jSGFvMUh6WHV0UE0xNzNvLURSNEVBSDJhQ1d5dll4bEVDc0N3TE5PSE80YmZJdVdZOGRfdWlzY0Z4Uk40ak1ycVdYc1hNX1pwNzBQNDhhVDFiMWxIUnZSRk1KNFhKNmhBaWVxbVV2Z0gzLVdPQlJkR2VSM19vN1ZwMVdJZw?oc=5",
+    "description": "AICTE launches applications for Mitacs Globalink Research Internship 2027; up to 300 Indian students to get .. ET Education",
+    "category": "Internship",
+    "source": "Google News Internships",
+    "published": "Wed, 05 Aug 2026 07:00:00 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.419198+00:00"
+  },
+  {
     "id": "7ddfe477ad8309997db6b84cfa0a452d6566827d7b2c5fabc94d470d23b0c9ef",
     "title": "Employees in MNCs and Big Tech Work Long Hours with No Overtime Pay. Are India’s Labour Laws to Blame? - Frontline Magazine",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPc0ZWN0ZTTW1KUFJyRzF3YWo5NUw0UGZjWUpTRFB5R1l4TVBGTHFYSFFoOTQ0MnE3QjAtOWdiaE5BeFlMcjhfeExtQ09ZdUpUS2xUNGNhOWh2aTEybGxCNFFaY2MtTEg0d0E0Y2NSUzFOR2c2bVdzYUo1d29FV0RHQ0VEMTJHWnczaWZ6dnp1MlZ4WjAtVHlySDh5enBLYlVOYzFwSzlUcF9FaDFtaFNXWnBQQUhWOVEzQWRHUDNnNEdTVUhINml1ak1TdWx0QmNLOGx5NVExa3VtTFk1M2FwMmkwQjBoNlpEZlhKMlBQc1ZZVURaMjdz0gH-AUFVX3lxTE5YdlBiS2pCN3pKOUNkSlByYnI5WmVKUnFsOGVNVXA2WkJPdW1GWDZmQmEtcmR0cGFCcFdOZVY5bG41Ung0V3BBN1JhYmxQUm9QWm92U1NmYkIwNm5UY09fTWRLd1dKLS02eVRVTlhOQ294QURkUHdKVjZSZjNhMlVQY0V1ZHFMMkE4T1pXeWVNWmZJb0VQa2NBb0FPOWtEck9qMzRoM1cxajJGTXFYNlN5aGhWUTEtQzZwTjdKM0k1amdvMVd5RGxzMjQ2cFkwdFgzdU84SnVia1IyTkY1UG9VeFJ5X3dCRjNJcUxrWjlBMTAzd1J5dFRQTUtJcGJn?oc=5",
@@ -1477,7 +1477,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 04 Sep 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349376+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897815+00:00"
   },
   {
     "id": "e180852d06d2d4221935027a94ce9f9f2fd083e5b052ac4b11d9afae5361a1ad",
@@ -1487,7 +1487,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Wed, 04 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267718+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870577+00:00"
   },
   {
     "id": "1e0760a8e5aad2ae32060291275bd867a958e6f5e94be9db0f8179ed419b8599",
@@ -1560,6 +1560,16 @@
     "fetchedAt": "2026-12-01T13:59:18.577215+00:00"
   },
   {
+    "id": "1cbc6731c23b13aa9be53ef652301b91eaa958a8007de6e692eca02bcbd8b154",
+    "title": "West Bengal Jobs 2026: Latest Government Recruitment Exams - Careers360",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lRk5UaHU5WURwazNKSThHNm9FNVBJeG1aQTlqdTEyZGlyMVctZWxnRW5zTU55Z2VhOUF5VEhBT1BRVXZ0LTJGa21vbUpTOG9hc1NVVlVIcl9jd1ViN3Z6amNYallxV1R2eG41MQ?oc=5",
+    "description": "West Bengal Jobs 2026: Latest Government Recruitment Exams Careers360",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 03 Sep 2025 11:37:36 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.465084+00:00"
+  },
+  {
     "id": "66f454aa10535ad479148cfde2c7c05b82f4b5bb688e9cc417dda137b7b6d786",
     "title": "Longer shifts in private jobs: Maharashtra Cabinet okays 10-hour workday; legal tweaks soon - The Times of India",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTDdwTVFnMnc4U1R1LXNmTjJ5eVNTQUpWeUJnNTJub2dpVEpCZWpMS2czeGRELUp5cmVrWkJSLUtUVUdDd09GNjIyWVBHbDVYRGxVbEpVNF9YQzl1aTNzanhSNy1QcWNmY25hOEZfZnpvMllXZnJDenMtT0Jzdy1jQ093YzVGZkNNTGs1QkFHMkxWN1hwZE9qQ3JKMzgxUWJlMFZKeEJqWnZndmdBMWhmRFNuc1YydnAxMVZ2R0FoVllqSUM1S2tQX2ZVM2hDbV9pWWlJTllDVFBXZnFiSlVWa0ZzWjhIYWs3ckRaSlRn0gHzAUFVX3lxTE1oLUxIT2V0SkRmclQ0eWEyakdtaG1YVWg0alJiTXNFRUl2WVhOQTlMdERFXzhEVW1NQnhaaHJsYV91a19GYUNtMk5neF9KQzFxd3ZlRG9hZGt2Uk9raTNoaXMzOEZvVFl1dU80N013V3gtaGRYQUxUbFROd1B1M0MtMEVzSXpXNXlXWmNwTXNHS2kyRjh4V2ZvWmJFSTFUODlRWU5rMTBIajhNOW5IZVFOVFZqSWVvNEZYVkY4aFlPX0J0aHFmU180SEdqdVlFU2QtUURWUTRkY3pxVHVrZmsyWDhFMGNCWjd1RW53dENETWVWTQ?oc=5",
@@ -1567,7 +1577,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 03 Sep 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349619+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897930+00:00"
   },
   {
     "id": "226810c36aa6d4130c76e956034381240a3e0bf98340af2818ff8f6c17f0fc30",
@@ -1597,7 +1607,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Wed, 03 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.795614+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464287+00:00"
   },
   {
     "id": "7754e9b07047889d697285ed4eeb0d8c8f2a266c89ed4acd9c332aa16378d75d",
@@ -1617,7 +1627,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 03 Aug 2022 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349116+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897616+00:00"
   },
   {
     "id": "187fbc7955f6b375edd18a95cb0a6f19b1a6fdd692af764b165b3fb2af59610d",
@@ -1627,7 +1637,47 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 02 Oct 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348827+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897492+00:00"
+  },
+  {
+    "id": "a79faa99bf68519af26b8e44f9364b7fa8f4e675313b9624fd8b54e7f272631e",
+    "title": "IIFM Assistant Professor Recruitment 2027 – Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGE5VTM3XzcyTzhJLVB5ajh2dHdCTFdqeFFXVnh2UWw5d0JpdHdTX05GSEVoekwxdmJqT04yd3dkc3pYTkVBS0hnS3lyYVJJd2F3dVduTlczQVZLSi1qUm5pcHdnczdHVG8ydUhYeE5UeDhabGYxRjBYQk43VDJKMkVkNFFwT3V4N2NQXzREamc?oc=5",
+    "description": "IIFM Assistant Professor Recruitment 2027 – Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 23:00:25 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464660+00:00"
+  },
+  {
+    "id": "a86f840b0bb84f6910fef704e69061b691a0ed8490517f26ef02349a0d15fe9e",
+    "title": "EOI Phnom Penh Yoga Instructor/Performer Recruitment 2026 – Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMUotQzlfMGM0Rk84d3lVNlNZX2Z6Ym1mVEhJUXZlemc3b0hFVjZiY1FYdXB3a01qWWpubW1wbHl3YmdmVGJSOEV2Zi1YTFJsN2lHakNyWGwtdG5wdjdpOUVnU3RneU1NN25iNEN6MjdMQ3dLS0d6TGxjcTdqNWcySUU1a21NNVRCS0hUZUlLMExlN0VmNjBfTTRNYjd2d0cxYkJ5Q0NR?oc=5",
+    "description": "EOI Phnom Penh Yoga Instructor/Performer Recruitment 2026 – Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 19:50:16 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464857+00:00"
+  },
+  {
+    "id": "b6b46a511e7b2e56f07693d61e9173d407f18781df6d312414614a4803a7efa0",
+    "title": "DIC Database Admin Recruitment 2026 – Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR1VXbFR4c2Ezb0gwNWI3RzdBN01qMThpQi0yQ3VqMXluZzNqbGY0cVd4aFNJVFhqTTNfZ0ZpMkRITDZzYXdXMUVjNHFndUI5RW9Zd1lhdDQtb3NJZ0o1NWlTenBibURtbnBkNDJUYXVoc3MzR2JDZnh6bm93SkVnaTFlczVVSHRh?oc=5",
+    "description": "DIC Database Admin Recruitment 2026 – Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 15:30:14 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464706+00:00"
+  },
+  {
+    "id": "45ef332fa83bacf23aa29b868124e447a81eae6bfbc85e1a7f8b2df69f653f87",
+    "title": "ICMR Recruitment 2027 – Apply Online for 3 Scientist-C, Scientist-C Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTdjanZjcTB6Y091blhyX3lMQjFzWUVOQUVBdjdPX1p0Ykc4UUc1azgxTkl4R0dWVzFOMmxSS3NTcjBiTXRUUHpubUhhNi00WWhmN2xJeW1qOU9QYmJSWHF2LU13VXlzNTB3Z1djWjdKYWVIRTFOMDVHVnhkVFBGVE85bnlTWkR6NFlVT0xRSzhRS3FIVG9NSnY4RkRvbmFTSURNZ1NqLXh2VFEyRFVRQQ?oc=5",
+    "description": "ICMR Recruitment 2027 – Apply Online for 3 Scientist-C, Scientist-C Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 13:40:14 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464984+00:00"
   },
   {
     "id": "7a177a4c493fcbb9de442499fe8c76b149a1cd72ddd0d84b714939259b5d7148",
@@ -1637,7 +1687,27 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Wed, 02 Dec 2026 13:36:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267503+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870433+00:00"
+  },
+  {
+    "id": "f9e8200b914925246d096ca4c801e348d7b0a16b360d10d460be65008a4e5867",
+    "title": "ECHS Recruitment 2026: 9 Posts, Offline Form - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLUExZEhuT2RiWG9IbmdzRnByOWRmUllBU0ctRXQ0djJWbk8zZ1RGM2xwUExjVzJHUnctU2RvWlFrNzFIQ0tKWEVyTExHNVk3c0poYmNfY1I2ejE2bmNsU2d0OWhoY0ppTm9HLVVHSS1kaDhjUUs3d0hRQmpTRm5fN3pfdU9WNWRZQjByUWlGZklXbTQ?oc=5",
+    "description": "ECHS Recruitment 2026: 9 Posts, Offline Form FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 12:20:14 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464722+00:00"
+  },
+  {
+    "id": "eab02ec9299c17c04e1f1e9116842c06f8da15c3ccddaf129369c41206f3fcbb",
+    "title": "IMU Recruitment 2026: 3 Vacancies, Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUlNZdUdseUJBaEtlVERNRmw3TERlRGhjaUF2TXVKS1NEbUk2UmRub25fWEUtWk9KVUZONG9qX1M4N0VfQzczbTNlVkVWUFp3aHVkZXQzTnpPNEFFM0lwZFMwR1FPQnZnZGxZREhPN3pGSW9JQXBORnhHZmowc1VUQlR4eXVJWjhXTmNlS2JURQ?oc=5",
+    "description": "IMU Recruitment 2026: 3 Vacancies, Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 11:41:59 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464841+00:00"
   },
   {
     "id": "2404effc7739b2d52a2da36acb7aad632b3207b0ab755a35d4ee5a84b7e65832",
@@ -1648,6 +1718,116 @@
     "source": "Google News Government Jobs",
     "published": "Wed, 02 Dec 2026 11:13:46 GMT",
     "fetchedAt": "2026-12-02T14:51:34.867666+00:00"
+  },
+  {
+    "id": "a9ace6d31adf79e5047ca84b6966eab27db7218ea4dd93c250799a13b223fd88",
+    "title": "KVAFSU Laboratory Technician Recruitment 2026 – Walkin - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGljZ3Z4LVhUYjZRZnp0STJHenRsXzlYcFNpdjBycTFocFJsTzl1d29vcC1jRDREYk80dVZHOWxXcDg1UjVBZ3ZkLUdza1BCWHJ2Z3JoR1MybEpFVnNJQ1o5VnQ2cTdnZ1k1a0lWUkNtd25sa0ZyRVc1Y0w1LXNUZUtwQ1g1NzAtTjQwQ0gzRnZJYU1uUmc?oc=5",
+    "description": "KVAFSU Laboratory Technician Recruitment 2026 – Walkin FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 09:20:12 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464967+00:00"
+  },
+  {
+    "id": "55a3e42a295656880b8f39b1c3ed1b81cbeda3d7f063ac0b09bd8cb51cd39d02",
+    "title": "WBSEDCL Recruitment 2026 – Apply Online for 37 Security Supervisor, Security Officer and More Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQalNacFU0WkJGTVRBOUhXM29sR1A2SmVFc0x3X2pQQW9BQXVSUlRnZGE0TC1PZVBlLTVPaWxXX182R0VTM1ZmNmFQVTNxTVFMNEJ1Q3NYbTRKSHhKcFB3eHRraTA4OTZva2ZBY09zWUdCeXF6LWNoclIyaHo4S3FWb1VIZ0dmYUdnUGFDNURrS19Ba2xDR1hVYUxuSDBWWDFndHkwdzN1eGViekE?oc=5",
+    "description": "WBSEDCL Recruitment 2026 – Apply Online for 37 Security Supervisor, Security Officer and More Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 08:20:28 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.465019+00:00"
+  },
+  {
+    "id": "b7c3b0c8ad4d6fcc9ca870cc32b56883dcb8f97e129adf133f639651af50f251",
+    "title": "NRLM District Manager Recruitment 2026 – Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2g2a2hEQ0x2TVFCMnJwWHJ2TlJHYzdpQ3pBamQwb29mbXlya29BZ0ZNX3JGMmNhV3Y3TVVlRUNFeG1Ea3pqUnlXWEhDV2pZLURZaEptbkRXeEpBTVZNVEhoRmtQQldoQ1FLNll1V2lTZGkxMGJwMmdtX0JfSHotOTJsXzB0Vk5pVDI1VVZuU1JKZTZmMURwejJNVTA2YUFXR0FrSEpHNUd3MXdfRWNxZg?oc=5",
+    "description": "NRLM District Manager Recruitment 2026 – Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 07:51:04 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464935+00:00"
+  },
+  {
+    "id": "fdcc990bda224c3026f919291e327e9305b8e5e97f3a27df87d86c4b44ab3308",
+    "title": "Malkangiri Municipal Council Jalasathi Recruitment 2026 – Apply Offline - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNnBrLTJra2RnLVhFTi1pcGd3MjYtWnQ4WUM2TWRvTmxDcmI5Ujk3b3Btck9FM0dsUkpJczR1SmRmRF9ON0w4OXZZRVk4Q3hRVmZYZTFqc0p5QlRUaU1iUWtGb2VoX2F4TV9uTGQ1R19HS0tHcEdSTDdsc3R5NWx4cktMTERpaFFQMkhfY2UzVENuMG4zUHdzb2Nqc1djemtLWjU0?oc=5",
+    "description": "Malkangiri Municipal Council Jalasathi Recruitment 2026 – Apply Offline FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 07:50:18 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464904+00:00"
+  },
+  {
+    "id": "37e80e7d2a41ba865a47622641b4ed7c1bd31b19540d2d83d64af8f3461caff7",
+    "title": "NHSRCL Senior Manager Recruitment 2026 – Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFY2U0s5WkFJN29wQ1JvcnNqaHB6LXZGM1p5VG5DZWdRRTJqSzdGcmkyVHZrQ1pSSGhoeHY5ZlFYb3VMUWZjOU5XRzc1enBBUlNSdHpDUWg1clJ0ZTlpcEktU2JYSm1qekhER0V2T1Z0YjgxNXQ5eVJxVkM4MlRmZy1rZHdreGlqNXdYbUMxVmFqdzlRanJDdG5XamxiT0k?oc=5",
+    "description": "NHSRCL Senior Manager Recruitment 2026 – Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 07:10:36 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464888+00:00"
+  },
+  {
+    "id": "fd76b497c852828f00f81009fe9dc98281bc1b34c587c448fce76a876c89de27",
+    "title": "NMC Makes 51,121 Medical Internship Slots Available for Foreign Medical Graduates Across India - Bold News",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTM2WEpHdE44bjlSMFFrZWZJdHJNbVBNZ0tHWHlKMjk0ek9JeUlOVG1GTGN3RHhJUUNsNGE3eklMQkpjemZDUk9TU2pvU1B6bUQtQ05JOUhtUTh0R3hXUWJXdFJnbHZvTkQwa2RXSVBqR1pwZ1o2RTZONWlJN0g2V1Bja2pQRHdXWWQ1b1l5Z1FhamtkWmpTMmVHNlVGNXdlR2NlOTJGTTZJZGxubXAyUmFOYWIyTGtBZHUtWEFR?oc=5",
+    "description": "NMC Makes 51,121 Medical Internship Slots Available for Foreign Medical Graduates Across India Bold News",
+    "category": "Internship",
+    "source": "Google News Internships",
+    "published": "Wed, 02 Dec 2026 06:47:31 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.417911+00:00"
+  },
+  {
+    "id": "68d629c5adbf83bc90060c6255dc60f3aff9da2c59beae6fee293c907bfa484b",
+    "title": "Sakhi One Stop Centre, Sakti Recruitment 2026 – Walkin for 4 Case Worker, Para Medical Personnel and More Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOWY0d0tGcWJvR2JRVWMzUVZjbUZVWXBySmhOTzV1U2Fsd21Ld0VQLUgwMFB3US1rbGY4ei1iTUFmQ2VGT0Q4YVRnZUxaMHlLb2JaZnBUcTJKYlNXYWRaWnpPUUZhYW1Fc3BHOGNRWl81VDg2RTdsN3prbERFMGstVWJTSlBua1lWbHVNaWxWODJ2QzQwZU5vLTFqYWxUbG1fU3JmOEQ2T3hhWW9lWk5uWGdnc1NIWnhteEtVSXJoYTdDRk9oXzNUbE1MOUZpb0E3Y3J2UU1VRmtveG9fT1lCVHo0TVNQcERy?oc=5",
+    "description": "Sakhi One Stop Centre, Sakti Recruitment 2026 – Walkin for 4 Case Worker, Para Medical Personnel and More Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 05:47:14 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464809+00:00"
+  },
+  {
+    "id": "44483a08b6b6b4be29261b7d4848d0e997e7100a16d5e2c997db71cb12d978ef",
+    "title": "UPSC Specialist Recruitment 2026 Notification Out – Apply Online for 8 Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlhoTkxRWmpJVDJuUG9xdEF5ZjNZQzR3UWRFT2VPbnZ0R2tUcURoQTVEcVMwRWRWdkNCcVJ1dVA4bFZJeU5ZUWVOOHJYTWhLNEZfNEtTQjA2RXcta0tfTVBiS1BxRUJzS3RPdE5MOVFMQWxOUzJfZ2R1UmYydEtoNk9TNWI?oc=5",
+    "description": "UPSC Specialist Recruitment 2026 Notification Out – Apply Online for 8 Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 05:32:53 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464827+00:00"
+  },
+  {
+    "id": "5f899d6bcf0600faaf610b2b0d4fa4633c9dd1e8d56ec9910a8b676c9117b69c",
+    "title": "TNRD Sivaganga Village Panchayat Secretary Recruitment 2026 – Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHRZR25qNjA2THROZHg3ZlV1RWgwZm5HSTBKSklwaG5kN0Z5VkRwU2V4Y0hVYUJTOHZjUlMxNFZHZXItbkh3YzNIcm0zVl9YcHhuaXFPeURsOGdRdjB2S2VtWERlS0JQN3UwRjlpS1cwa3RFLTVZQ0pIU3VrT1FfTlVKYnhfV3FrQUFpTWt2Rk9pdkNrTUFlUi1pRHc1dzBsaFQxMi1rZ1IyU0lTS3VVdHdlTW4zVy1yaFE?oc=5",
+    "description": "TNRD Sivaganga Village Panchayat Secretary Recruitment 2026 – Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 04:45:08 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464920+00:00"
+  },
+  {
+    "id": "a06145cebc72cf9d16166d0bcb11820c0e15f7c1865f2035e94b3799e5569ab1",
+    "title": "RBI Grade A Recruitment 2026 Notification Out for 40 Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLVkwZUR6VHd5ZlBYaHVITmVoQUFoaTNoOHF1M01yb1VwSk12TUxwNUdRc1RkckVwdVdoX0xRdDN4YjVXRDNhY2Z3T0tNbWhmWEZJX29SMGI0R3lzQy14Q01vZHpub3F1ajlmUEVEYmprR2hxejJkR0FyV1BVTGdveVFtSFNuenVWcEFTWGl3R2U?oc=5",
+    "description": "RBI Grade A Recruitment 2026 Notification Out for 40 Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 03:54:06 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464788+00:00"
+  },
+  {
+    "id": "645ef16957f64ed086272e541ef90c01f9a0be23491f8449fe2775b0e62e8ee6",
+    "title": "Oil India Recruitment 2026 – Walkin for 13 Paramedical Hospital Technician, Nurse and More Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVi1vUEdWS3J1QTN5R3lyWE5yanNjbmRjZGo4VExYOHdYWURFNVdVSjVzc0NzYmVzM2RrTDRfb3VTclJzTVJOYjVXODJldnhEc25YUUVTMjltWEZiZkFweTFETkVLYlc2YXczOHRUY0Z5VExrdUc5cHRVeDZvVllUN2I1MjRiem1uZU9ITFl0WEljaDJ3UFNEVkZ4bm9KVGJNajRfeFlVVkhxRjZ6eFNr?oc=5",
+    "description": "Oil India Recruitment 2026 – Walkin for 13 Paramedical Hospital Technician, Nurse and More Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Wed, 02 Dec 2026 02:50:32 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464756+00:00"
   },
   {
     "id": "c8b19660f9f9140aae292244c136b393e3c22b4a30c2165a55b6ec1b946de74d",
@@ -1667,7 +1847,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Wed, 01 Apr 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.797110+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.465071+00:00"
   },
   {
     "id": "3b52c68eb074d71eb6918187d07d8d98519445ab04eb18e9ec8626f2a8b54deb",
@@ -1677,7 +1857,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Wed, 01 Apr 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349293+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897793+00:00"
   },
   {
     "id": "410539bc1cff8c4983db5d6b3fb5e911dbbaaaeea17e63dc4841cd8675b36ed7",
@@ -1697,7 +1877,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 30 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349548+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897164+00:00"
   },
   {
     "id": "6ba6347090b2b4c30438dacd656258b755e98f5fda37918a2d255782865a2a4f",
@@ -1707,7 +1887,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 30 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349569+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897914+00:00"
   },
   {
     "id": "55def58f3b9a78f248875f67d333a02b8fab430ab2c9662cfe384117f2bbd88d",
@@ -1717,7 +1897,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 29 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268283+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871047+00:00"
   },
   {
     "id": "4a5b3d934e3a4f69168fb7c7895519783304b548ab3421503321eb714a5799b9",
@@ -1727,7 +1907,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 29 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941288+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418137+00:00"
   },
   {
     "id": "ef68ab2871a3285c545ea92d0e63f0d7c7114a19aed6f8fd8d1a5e5e157348c2",
@@ -1757,7 +1937,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 28 May 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349677+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897967+00:00"
   },
   {
     "id": "6b3f59efdc444c9c9d4c1df705a8ced0872cd5a17c744de2b409aa4bf8c5fe7e",
@@ -1767,7 +1947,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 28 Jul 2026 09:28:39 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942899+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419216+00:00"
   },
   {
     "id": "1f58c374825f1fa7dc15eb728b6467aa632243db04081ccbf2883a4de3c9223f",
@@ -1787,7 +1967,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 28 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941983+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418599+00:00"
   },
   {
     "id": "8c405dc5064696161132ec3f82d490ddcc77d9baf3714f347cfc16d223e7d3d5",
@@ -1837,7 +2017,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 27 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350174+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898252+00:00"
   },
   {
     "id": "971c891548c5f7e99500ce7551c1068c2b08b7c91eaa125598b37e5a3ce7bc78",
@@ -1847,7 +2027,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 27 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349432+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897867+00:00"
   },
   {
     "id": "3e3585326ef9fab3463c3e1b6d4b942febf0bf9f5efdbfb7a4e1c340b3eb9af4",
@@ -1857,7 +2037,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 27 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942044+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418621+00:00"
   },
   {
     "id": "d942da40fffa10bb782b0debdb87e70ceba015a598b874817e915bcea59f1a8f",
@@ -1867,7 +2047,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 27 Jan 2026 13:04:07 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268446+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871173+00:00"
   },
   {
     "id": "f8ecb9c36b39521aad49c61630abcf47b8d01e6fd3ef7ef88d964801c3b13f1e",
@@ -1897,7 +2077,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 26 May 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942600+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419044+00:00"
   },
   {
     "id": "baadbbbf123d416f9be98ce5ff4b964ae0c0147adfbc8a0a234b870dfa32e9a9",
@@ -1907,7 +2087,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 26 May 2026 04:52:16 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942768+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419159+00:00"
   },
   {
     "id": "88bd9b4d2d02645458b4d43fc82f4684c30131c3e99c901ffe5902fb6273e848",
@@ -1927,7 +2107,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 25 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268305+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871062+00:00"
   },
   {
     "id": "cd67d8714ea75b322ae757175562dab064c749eb9231e06b847510150aded33d",
@@ -1947,7 +2127,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 25 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942668+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419060+00:00"
   },
   {
     "id": "6afce158ad760daf312f9ea320fcec9382730572905c3fb8c680df3704f41d78",
@@ -2037,7 +2217,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268810+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871492+00:00"
   },
   {
     "id": "a4578381255c76883a49b054927523f8f4d53d4a39eea837bf00f10556a710c1",
@@ -2177,7 +2357,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Tue, 23 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.865559+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464029+00:00"
   },
   {
     "id": "782980787e8fd049c6132ebde8fdf6d00c7d7b5d00890581979a3013e8a24aef",
@@ -2187,7 +2367,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 23 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268836+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871530+00:00"
   },
   {
     "id": "10c3732dedae60616d8b806515f6e826b98e7f739639e2ccd39008d52fab93f9",
@@ -2227,7 +2407,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 23 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941693+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418406+00:00"
   },
   {
     "id": "fea5b8539ca810728d0ee09856ad27ae7b0dc34ae5a6619d8d3ded67f7b15725",
@@ -2247,7 +2427,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 23 Jul 2019 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349643+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897983+00:00"
   },
   {
     "id": "5aa057e5bad7883631aa911dc596870a5f2c1952ba29d3cafc45afc947a9b78a",
@@ -2267,7 +2447,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 21 Jul 2026 11:08:16 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268054+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870916+00:00"
   },
   {
     "id": "d508311801c41a9d2b31a68ab88190abfd99d693b1bf8ebcd255e224ec290b6c",
@@ -2287,7 +2467,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 21 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348548+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897198+00:00"
   },
   {
     "id": "8d83cad89161ed8ade05701baf4d9e67ff527b93183de598b4f10b9590528482",
@@ -2297,7 +2477,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 21 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941201+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417893+00:00"
   },
   {
     "id": "32147456081cfa90a83af9b166f1a46321b95dde2b62def436bf9ab69e1a9cd2",
@@ -2307,7 +2487,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 21 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942645+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419073+00:00"
   },
   {
     "id": "b0f74df8a48181f7cfe1bc6c1acc338be57988ae82c887f996a063032ed6b80d",
@@ -2337,7 +2517,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 20 May 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349149+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897601+00:00"
   },
   {
     "id": "6536b610bea8117c1acdae1fbc500b68d8927c0323738e9b4779431d438d2014",
@@ -2347,7 +2527,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 20 Jan 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268468+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871188+00:00"
   },
   {
     "id": "5afa3d37a7407b6f202cc1ea4e13838843dafba5e0467fb353788aa6248ee465",
@@ -2397,7 +2577,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 19 May 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941095+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417958+00:00"
   },
   {
     "id": "87e49ca658705dfbf9e48a09858dea47f84ecb8830d6c267f0d4532e59b80599",
@@ -2467,7 +2647,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 19 May 2026 04:46:47 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268421+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871154+00:00"
   },
   {
     "id": "ea8483400228d5dd6a6df20226b4ab64bedec508218766f199b4a9a24b7e759d",
@@ -2477,7 +2657,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 18 Nov 2025 08:00:00 GMT",
-    "fetchedAt": "2026-11-28T14:58:07.020564+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897372+00:00"
   },
   {
     "id": "bfea5e6ee36bbd8574ac952ac0f4d258b64fc879f56318ba715a8c402c28bcdb",
@@ -2537,7 +2717,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.865236+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.463975+00:00"
   },
   {
     "id": "e91f2ee26961724be25a5ff7f478c5d47bad307ce258328d9ff2912614c7fdd1",
@@ -2557,17 +2737,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268930+00:00"
-  },
-  {
-    "id": "3ba7755b3436d88c2a76ca808e02a58eb2612716dd0106b36d39c165b81ed280",
-    "title": "Andhra Pradesh Jobs 2027: Latest Government Recruitment Exams - APPSC, Police, Teaching - Careers360",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdFJka3c4MFVLUXk3bzZyUUpETlBvZnNBb282eEZhcFJKZldVZ1dnb0tzc1dNX1V6TlFpN1g2Ynp6LWtmU2V0RUNLSjhBTUh4R0xLaTR3bXlzZTFFTUFWVlo2X0Exc19hUDc0bnIwMVg?oc=5",
-    "description": "Andhra Pradesh Jobs 2027: Latest Government Recruitment Exams - APPSC, Police, Teaching Careers360",
-    "category": "Government",
-    "source": "Google News Government Jobs",
-    "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.796963+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871546+00:00"
   },
   {
     "id": "f136282d142b3accc45f19d2f9b60b8cc1595389cd2304dbd0ea6018b82cd111",
@@ -2587,7 +2757,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:18.267225+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897436+00:00"
   },
   {
     "id": "c7fce953099289a146ba672362a880062a9001299203f699104b0ff240391edf",
@@ -2637,7 +2807,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 16 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268189+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870962+00:00"
   },
   {
     "id": "a463afdcf888282c47367719e5a8cbcedfc4a80b28598ff8f8e3031e08784631",
@@ -2687,7 +2857,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.866532+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464089+00:00"
   },
   {
     "id": "9b734f8a0620bb7fb07b65d7ef41fdf1a1c0c2894d1f0bd40c5f029634521e4f",
@@ -2697,7 +2867,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942330+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418653+00:00"
   },
   {
     "id": "10638be4c7c6fefa271c6a9fdee46be470a1b7f7e5087484d97a98cf72084e6f",
@@ -2717,7 +2887,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268086+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870850+00:00"
   },
   {
     "id": "cd1f9b9cac766ccd4a3a2938472bba4fd43258fb0be7f3a7065b021683f7ecbc",
@@ -2767,7 +2937,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 11 Aug 2026 11:32:59 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267816+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870643+00:00"
   },
   {
     "id": "ea618f8188e771335e9ad59f1953e912f3b529d97bbb62c7626e2988f3b3a02c",
@@ -2777,7 +2947,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 11 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942991+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419285+00:00"
   },
   {
     "id": "f211cdae86dc1accc4afefec11012f5b5f6efbe974172f5b7680fb02e19fe97b",
@@ -2807,7 +2977,17 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 10 Jun 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350484+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898461+00:00"
+  },
+  {
+    "id": "db6a1396ec6d362c24dc18835d459663c8ad63621c717d7eaab9c4690d24dc5b",
+    "title": "Tamil Nadu Jobs in 2027: TN Government Recruitment Notifications - Careers360",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vTERKeEZ0bC1jckZNbDI3OGY4ZDF1QWhJMlZleHluSXBhd0o3Q3YtUmRSZGdGRTltTW52ODk5SlduQlRJc2NHcGpnTHdac1dmVzJNWVJOWHQ1bVVZbVRibDlzNURSRFhESW9r?oc=5",
+    "description": "Tamil Nadu Jobs in 2027: TN Government Recruitment Notifications Careers360",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Tue, 09 Sep 2025 11:08:07 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.465189+00:00"
   },
   {
     "id": "5a88df696ddc872f9faeb893c893ff2a872067335cbc9727aa0a171e4c53300f",
@@ -2827,7 +3007,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 09 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.269163+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871710+00:00"
   },
   {
     "id": "264fac0e9b31da62f57939992ba51b208526c3bc3ad113558d935c3b9a534569",
@@ -2847,7 +3027,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 09 Jul 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350361+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898382+00:00"
   },
   {
     "id": "2799792690bdf1b6c5c46c701bf34df184ef4ab32609b7d43ffa9ac1c230e041",
@@ -2857,7 +3037,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 09 Dec 2025 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349593+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897949+00:00"
   },
   {
     "id": "72155c88384834bf48b6c1bca94478150791b7569b3895ad9186f25f62047d67",
@@ -2868,6 +3048,16 @@
     "source": "Google News Government Jobs",
     "published": "Tue, 07 Jul 2026 07:00:00 GMT",
     "fetchedAt": "2026-11-29T05:21:24.354056+00:00"
+  },
+  {
+    "id": "adad6f046e9d4394993fce5df1782b7d526d677c7416aa223d4f7a7fbd95b1ed",
+    "title": "DITEC Internship 2.0 prepares engineers for India's digital governance future: Ashwani Kumar - ET Government",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd0oyWDRNOHp3YzRBeWdyeHktVlNhZEJEbS1KQ3ZsLXZDMEZIUVZXSUZmTlUzT093SWtSbnBQeFB2TXNkR1BMNGZtc09fcm8zTVo0TFVNTU9TQWd3VzI5aU0tYTltbDc4dXJGMnlkU2RET19TSWlQYzJVWFNIRHZIa1M3ZnIxQUpEZkZRX1l3RVRNVWVhR0p2eFZ4NzB1ZF85U1hNd213TGk4bC1IdXlBNTV3RUxNNHNrQUVhei1wN3FvMm5pcWxpMzFCYkNTRi1Wa0dPOXdfLWtkUdIB3wFBVV95cUxOcDdvNG9NYm5lSEpvT2ZldXRRRTRITURudmNQTkYtWnNucGZodHd0R2tUMEFQY2xrVkpYcmNvTzJmY214b1VUakpwVXhVanlLWXlMVHpVd2QxMFlNQklCeEpGQS1pUmZPOVFLemNvOVVOM09TdDF2NDVOcThidHZXNVdUQ2h0LUszTkZDRFYzT3RsNkUtMU5oOG5OeGJZWm5VcVRUUEF1R3ZyZjk5MHNtVV9XQ3lfWkVWZVlieFVoX0FfOEZUa0VjLVFqRzVNVHVMNGJmVkxKWkNCaVplTndZ?oc=5",
+    "description": "DITEC Internship 2.0 prepares engineers for India's digital governance future: Ashwani Kumar ET Government",
+    "category": "Internship",
+    "source": "Google News Internships",
+    "published": "Tue, 07 Jul 2026 07:00:00 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.418375+00:00"
   },
   {
     "id": "f13ed261b88dde2097dca5bc86de9678e52929013149d0e85a64c06556e9d43e",
@@ -2907,7 +3097,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 05 Jul 2022 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349902+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898102+00:00"
   },
   {
     "id": "e04ddf4decd0cbd47fb33469547a8dc8b92a8a1584030d2af2167fe8a6e6ad93",
@@ -2937,7 +3127,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Tue, 04 Jul 2023 05:40:28 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.797160+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.465233+00:00"
   },
   {
     "id": "5008f5a5e059f461c6c1d7427568ed821f7108aadb97a546d3b34692f79c4f98",
@@ -2957,7 +3147,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.940784+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417755+00:00"
   },
   {
     "id": "81da3623d3af549c52cc4f681cef673d3bfab1bf735c0c9263334c95350aff47",
@@ -2977,7 +3167,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268028+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870900+00:00"
   },
   {
     "id": "e26e0dbabef68c92cb34bf87f9ddf6c5f7ed062b2c8670811641ef92d0573e76",
@@ -2987,7 +3177,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 03 Mar 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268351+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871109+00:00"
   },
   {
     "id": "f77495ad2d8f2afef3b2570d9b6f6708a4bd7e5d3c44ce29ceb929902f9be136",
@@ -2997,7 +3187,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Tue, 03 Jun 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350289+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898331+00:00"
   },
   {
     "id": "57322f6b11c429014f7f89e3bcbfbaef1d52640bd267f5892d1300f49b9a3a71",
@@ -3030,6 +3220,26 @@
     "fetchedAt": "2026-12-02T14:51:34.867168+00:00"
   },
   {
+    "id": "9cf69e8b0e80cae6eb11211ad600d47d7d270226fab94367cc27e3c0beeca934",
+    "title": "Balmer Lawrie Recruitment 2026: 13 Vacancies, Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcEd4TmM3bW9XMVd4WEV3SHo3eTRpZGhJX0R0TjR1dXpMS1kyRm41MjVvWHNTVWdkQ3VhS0ZzRnU3aVJYV2haWHlmSkkyajdyejJWbVNPMnRWbTBlZGI0NXhoXzBKalRxRU91UzRBbFQxWnRMSTltZVdwd2R1dk4wRV9YLUJZS0g2TTVDV1g2Z2plbjQ5U3c?oc=5",
+    "description": "Balmer Lawrie Recruitment 2026: 13 Vacancies, Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Tue, 01 Dec 2026 19:20:14 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464872+00:00"
+  },
+  {
+    "id": "01ee673707d124651840eba2031c8513be709a6dc429e273f00b9e5f47e1029e",
+    "title": "DSHM Recruitment 2026 Notification Out – Apply Online for 800 Medical Officer, MPHW and More Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORGE5QUZxUkhyY0VDTVV6Zk5acG41VzF3Um5rTmRNSDFnNXJ4UVJ6QlZVazJYOXB4cVpabzVvMTBtZE94eUx3UTdnUzVFZDFuQmpjLV92SUxTbU5UeVlVWU5NZ0Q1WWtzeVgxUi1sOTRHLXE0MV93ejJEUlZCdEV2WE94YWRUSTZDZDhxTXlGWDJ2LVhpX1dxODBB?oc=5",
+    "description": "DSHM Recruitment 2026 Notification Out – Apply Online for 800 Medical Officer, MPHW and More Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Tue, 01 Dec 2026 17:50:21 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464953+00:00"
+  },
+  {
     "id": "30fd3b5065e3d32b9d77596014ec25c0df64abe948b5086cc5688588e18d893f",
     "title": "AIISH Recruitment 2026 – Apply Offline for 2 Stores and Purchase Officer, Assistant Registrar Posts - FreeJobAlert.Com",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR21nSVV3ZjRBclRnSE13OWV3QkRSbFdLUTJHeFRSNGJ1eXMyMG5DVVJtb1NRQ1lrZTFCeVR0Q0FJM2o2Sm9NVzVMQlp6M0VDaU5MdXdxbFBWUHlNX1JZWE9Zay1BaS10X092bDlLSXdveU5VZjlITldBZFQ5WUIxMGJaOEtZVkZnVGVzcUdZMmhNam50UVVtYk9NU1lUTjg2eG4ycHl2dVk2WWRjZ2Iw?oc=5",
@@ -3057,7 +3267,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Tue, 01 Dec 2026 09:40:47 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.795920+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464738+00:00"
   },
   {
     "id": "e097ad2d2a15bcc3ca38033ae615985779749d89e2ab9b9b02db67400d6699b0",
@@ -3127,7 +3337,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Tue, 01 Dec 2026 07:50:20 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.795871+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464675+00:00"
   },
   {
     "id": "fa3880cdf891f3b09ef2b6a3b8697773d5e7485d34bdad94fef3476f7c30fed7",
@@ -3247,7 +3457,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Tue, 01 Dec 2026 04:21:08 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268680+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871371+00:00"
   },
   {
     "id": "3d8163fd149ed2293592e81bb6b3a8098a80842601d757651e9efb4a86b05724",
@@ -3257,7 +3467,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Thu, 31 Oct 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350195+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898266+00:00"
   },
   {
     "id": "c85db9e30f01bdeb41bf7d0dd305976a112dce109da4bd0c56a9d9b0e043e5c2",
@@ -3277,7 +3487,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.866098+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464048+00:00"
   },
   {
     "id": "e9c92fae78b47ef1ef6f869d574b7a91fdf8dc1ccdc7b2759fe0dcbfe7af0331",
@@ -3287,7 +3497,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941263+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418100+00:00"
   },
   {
     "id": "eac8921f355ae565851f98534c31fb023b62487974f541f6eab97e02530d2807",
@@ -3297,7 +3507,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942695+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418980+00:00"
   },
   {
     "id": "2f38b00bc87cae2daadddfcd2223abdf23d15bfb87e4e13962d00b133bb1794e",
@@ -3307,7 +3517,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942520+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418943+00:00"
   },
   {
     "id": "011bcc89954ad06facdf94f88f6f7607b2159db1d40b53891ee0670c6c340dff",
@@ -3317,7 +3527,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.943188+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419419+00:00"
   },
   {
     "id": "0b0cf0d1336db33d4526f017d468e206877bde0df80b3b72ee355e0ee4604e94",
@@ -3387,7 +3597,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 29 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267884+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870776+00:00"
   },
   {
     "id": "cfab28a04bb67be765e1b8fbace1982d95629a60bdd11e1f600c723863c6e1b4",
@@ -3427,7 +3637,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 28 May 2026 11:46:55 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268399+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871139+00:00"
   },
   {
     "id": "e41bfe3d3876eada0fda39b6631dc5f3bf6e70ca78aa0d97f8fc8dcac1836800",
@@ -3450,6 +3660,16 @@
     "fetchedAt": "2026-12-01T13:59:19.101847+00:00"
   },
   {
+    "id": "3ba7755b3436d88c2a76ca808e02a58eb2612716dd0106b36d39c165b81ed280",
+    "title": "Andhra Pradesh Jobs 2027: Latest Government Recruitment Exams - APPSC, Police, Teaching - Careers360",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdFJka3c4MFVLUXk3bzZyUUpETlBvZnNBb282eEZhcFJKZldVZ1dnb0tzc1dNX1V6TlFpN1g2Ynp6LWtmU2V0RUNLSjhBTUh4R0xLaTR3bXlzZTFFTUFWVlo2X0Exc19hUDc0bnIwMVg?oc=5",
+    "description": "Andhra Pradesh Jobs 2027: Latest Government Recruitment Exams - APPSC, Police, Teaching Careers360",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 28 Aug 2025 12:28:53 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.465144+00:00"
+  },
+  {
     "id": "cd3c10191b8c07277e30b47887b97027cfeac6c7a5c100e6f2595b0c5c3bc958",
     "title": "One step India can take to make private sector jobs more inclusive. And it’s not quota - ThePrint",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbTlOSGhlZ0xrRWVLOEd5VHpMdi05WWZUYlB2c2pPOE9jeTVPSGhpWWVGMnFXMS1vTk1YUHJIRXNvaGZjOVlKajFnVDZ6SnNKNjNXZ3kxb0toT2s3ZXhzdHJPQVdoQUJJMnBUbXI1dk92Q1lLNEZJb3RmdUdPZmVLSmtBUUZsOTdwMTJ0ODhhYzNxd01XYkFCakZ6bHBnWDRNdTdZUHdvYTR4RGN2cE9OVEJB0gG3AUFVX3lxTE42WjdUbC1PRzFLbGwyR29OS1diTmdnZDZKVUg5QllVZVdKSFBVQnkycy02ZEVsaXpCRzZYVVc1T3diNmcxdlV1X2pfXzVhNi1RTXZOZ0ZpbUd3cDVZN3R0aHE4aW4yNjFCUzB1MFU0Q1dkOXNnX0VEWGhmeGdYeHRMaXhDdWF3eXJlNjNTSl9fWDdRX0hBZFVYeEM1cGZyS1hDWUoyOTdHQURsQ0Jmd1ZjVF9Femt2MA?oc=5",
@@ -3457,7 +3677,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Thu, 27 Sep 2018 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350152+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898237+00:00"
   },
   {
     "id": "fc6b5427338f385ddb229f3eecada512f8d5f9d17cd50ddfd4332009a3a35bf2",
@@ -3497,7 +3717,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 27 Aug 2026 10:34:01 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941426+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418229+00:00"
   },
   {
     "id": "ef36363b6de7b451bfba7e1f50b1573c676fb10f28851d03a8e27d82f8bdcd8d",
@@ -3727,7 +3947,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:19.099841+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870668+00:00"
   },
   {
     "id": "d00197aa9de0c321c794ed954deca01a7d44e0b6b9809fe2a199b35149fa94d4",
@@ -3847,7 +4067,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 25 Jun 2026 16:13:20 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942964+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419267+00:00"
   },
   {
     "id": "8d6d247ee94311ac31f8eb148b33b412e4f390a55f74855f7fe82798514bf8b0",
@@ -3857,7 +4077,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 25 Jun 2026 12:36:42 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941144+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417987+00:00"
   },
   {
     "id": "dfd1b6ac6a729ed28cf22923a3522ad0f079cc024d7f3c3f9a59213b347e3bdf",
@@ -3877,7 +4097,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Thu, 25 Jul 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349092+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897578+00:00"
   },
   {
     "id": "76740f8241de679df246d44b4817e129171897adcfd96f21e7a294dcf67c651f",
@@ -3897,7 +4117,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 23 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268980+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871592+00:00"
   },
   {
     "id": "b02d6495c1c0d80b8ac7663c8b351182ef6becc00cfea64b842c56d41ce56f5f",
@@ -3907,7 +4127,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 23 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941806+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418460+00:00"
   },
   {
     "id": "a9b7bd086af638da21907fa6ceadd903450ae42bec8d44ca80183ea2e57d8a52",
@@ -3917,7 +4137,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 23 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942722+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419112+00:00"
   },
   {
     "id": "f8e61b297231dc7748d7ed622d965e1f3f15aa6b2a9b02dbf3d7237f5dd4ec80",
@@ -3927,7 +4147,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 23 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942282+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418825+00:00"
   },
   {
     "id": "e05e6060ded3d4cb43fda7ecbd413081e7f100cfa55256cd67aed67e04bde3dc",
@@ -3957,7 +4177,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 22 Oct 2026 05:20:44 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267628+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870503+00:00"
   },
   {
     "id": "2c8924ea65e92bcf52afa8c73f6f02c7468b0f88f1c37a1b4d520e97567cd00b",
@@ -4167,7 +4387,17 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941598+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418311+00:00"
+  },
+  {
+    "id": "fda9e5a8af6b446bd3059b830b5714e92809fdcb1a5e9d59c4894882e27fa2b6",
+    "title": "AI jobs are evolving faster than skills. How DataMites is bridging India's talent gap? - ET Education",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR1lrYVk3cUlOcmlSeENJV2tuUThMS0p4Y0s4U1k2NmU0b3pnVlhWMmZwazVtZTFJZ2lzeC13RlZSOGV1N25BUlR3S2VHVWNJbTVoX2xmLU02b0VWVU9RQ0JiYklxbi1FREk0UjF3ZGo5RHIyWEtQbG8tbERJaWdxWVZySmpoblcyVzhhMy1DTnB4Y0ExNDB4RUxXY1pGY3BidTI4ZGhLUmhHYms2VWoxWHJIUFI4TTJrZ1Z5V1pYRzQ3bGM5aTVadkgxakFiY1BfM0NQLWxZelp5ZjdsdnYxV092VlpsVG5zcFHSAe8BQVVfeXFMTXhCbFdZRkFOc0ZfNGZkdkdQNW1TTFZEOUNlZXBFTWJOemRsakNZY29TUEJDWDRHNjYtaXZQZHlmRW1QWURqc0dPRXh1M2FsRFR0alZPSkgyS0ZfdXJMTjhTZVprcVlZNHlFWEVYSllQQnJqaDJsWkNBX3dlWGhMVmRsblhQOHM0UTRfR0NSTHRBemJLVzQxbUd5OGNvelhhZ0RSdHVFVjd1LWluU1RzTmVkc1A1R24xcEo0VWc2R2VlV184U2ZIYll3WTQtUE5XMjNZT2xuLWE4M284ZWFJZUNUZUdaMU5Fd21reUZqTEE?oc=5",
+    "description": "AI jobs are evolving faster than skills. How DataMites is bridging India's talent gap? ET Education",
+    "category": "Internship",
+    "source": "Google News Internships",
+    "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.418023+00:00"
   },
   {
     "id": "d892fbf18cbd03de3a7614c8158658d444d46f84a059e94beed46930851ddb86",
@@ -4207,7 +4437,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 19 Nov 2026 05:15:09 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.940967+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417859+00:00"
   },
   {
     "id": "150da0b81d68444d461b6a4114f3248c06ae9dc6a3c76335f6e7ff36d96817bf",
@@ -4217,7 +4447,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Thu, 19 Mar 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350311+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898346+00:00"
   },
   {
     "id": "4ce6f163eee7da0282f376345018cdd6fdab4c800d199e7c7dae9bf32d19998c",
@@ -4247,7 +4477,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Thu, 18 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348490+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897147+00:00"
   },
   {
     "id": "859a3e3b9e7b59acad27e217517af6a1d1bae67cd1e6560f51b6e99b2c6867f7",
@@ -4267,7 +4497,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 18 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942575+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419012+00:00"
   },
   {
     "id": "a38e98cd88cf0d97573889163dc478c9674c4759f68c4412ed2dd3e19b362f7d",
@@ -4287,7 +4517,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Thu, 18 Jul 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348878+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897524+00:00"
   },
   {
     "id": "91f761b0a2f1cc1dc33d630b90e2696d38dfd983770f87289de3b0633614cbe2",
@@ -4307,7 +4537,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 17 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942626+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419027+00:00"
   },
   {
     "id": "25cb762b2d76f243753decd87a2da6a522aca7b108e9f85ab982e72fbb842c0b",
@@ -4317,7 +4547,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Thu, 17 Jul 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349779+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898036+00:00"
   },
   {
     "id": "cdc2e1d0434c082d85be566e12e272de0f14a82f8fcb8a11ed1856be0789e754",
@@ -4377,7 +4607,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 16 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942154+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418691+00:00"
   },
   {
     "id": "2efe7743761a90e2583fca5bf2cb3722bd916840640af85b615725fa5ae9fd59",
@@ -4417,7 +4647,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941781+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418444+00:00"
   },
   {
     "id": "a1850857e91490ab82a6cdbbb1a20c0d451e86ec94357c9abf187dc7d5a53255",
@@ -4437,7 +4667,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Thu, 15 May 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349175+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897633+00:00"
   },
   {
     "id": "490c6a7e4cbd04edf5510faba5c01bbecf50a9e88b7b3f77f1718b2d78fdaab3",
@@ -4447,7 +4677,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Thu, 14 Dec 2023 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349503+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897883+00:00"
   },
   {
     "id": "794a8bc33e99eeec214bdd8114466c6f3611560d8fd80615698c6e414a0c26a9",
@@ -4477,7 +4707,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267743+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870595+00:00"
   },
   {
     "id": "91b1b6a94c481d998b19c43a96035acdf2a10b93e55dd8b9d7d268def0ee2e98",
@@ -4487,7 +4717,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.269080+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871676+00:00"
   },
   {
     "id": "540f8ed87dbbc6433056042f26c0c872e010c33ab6ec76aafde2423d6db73950",
@@ -4497,7 +4727,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.269003+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871608+00:00"
   },
   {
     "id": "3190ac5867806ee112a0448249d22a7edb7d567170284656ceaa0ff5ac210387",
@@ -4507,7 +4737,17 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.865060+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.463993+00:00"
+  },
+  {
+    "id": "f15f46c363846484ca43aa797c72b01341211d57c1f7afb85e10ecdd4d0e6561",
+    "title": "RRC NR Apprentice Recruitment 2026 Out, Apply Online for 4651 Posts - Adda247",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQm40TzRhSVpwRldpVWxCU3VWSS1NSXlTeG13QVByczdUZVh6Tmt0aFptVG1CUnItRVNRa1pXS1dJOFBPZFo3dTR2YnBkVjdWQ2ZkSmlGb0phYWtkZy1DMG1QRFlya2ZubTZ1QXBGb0FfdWNFc1J3UUhac2NyUVBleg?oc=5",
+    "description": "RRC NR Apprentice Recruitment 2026 Out, Apply Online for 4651 Posts Adda247",
+    "category": "Apprenticeship",
+    "source": "Google News Apprenticeships",
+    "published": "Thu, 12 Nov 2026 05:08:15 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.870725+00:00"
   },
   {
     "id": "e3fdd3bce35fecd38dff96bf3fc1c451a4ac2ec15f1bcff2f1a5ced9127e406c",
@@ -4518,6 +4758,26 @@
     "source": "Google News Apprenticeships",
     "published": "Thu, 12 Mar 2026 07:00:00 GMT",
     "fetchedAt": "2026-12-01T13:59:19.102159+00:00"
+  },
+  {
+    "id": "bb409fce23a51a88e6547221956b95de02cbff0e4e24eb10c5d493bad3514894",
+    "title": "Bihar Government Jobs 2027: Latest Vacancy, Online Form & Recruitment Updates - Careers360",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3VWFkX1RBM1RWTzVNeGhQbjJKNFZWYm1vTng2NjFjU3ZtYmZNU2NURm52TzUwR0dLLXhVZGl4bTFUOFZUN0FiekxOTGFLVzl0Y1l2MVRkcFVOaVZQS1ZCM3Z0cV8?oc=5",
+    "description": "Bihar Government Jobs 2027: Latest Vacancy, Online Form & Recruitment Updates Careers360",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 11 Sep 2025 11:15:43 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.465127+00:00"
+  },
+  {
+    "id": "ccc7f81952e063fc6595af61656689ef4d7ffd4d8eabb920ec01a1a45172da05",
+    "title": "Assam Jobs 2027: Latest Assam Government Recruitment Exams - Careers360",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CcGF6VDNWcE52QWZnSmp4aGlxbWxmZFJrUEFSZDBTWVhHOFBNTXlaVnhobXR4VXJ0Y01pR3JyRF9WZEhsM2ZOcU51MGd6aG9LcEtJTVY5aEZBUk51ZFZTbDVFQ1M?oc=5",
+    "description": "Assam Jobs 2027: Latest Assam Government Recruitment Exams Careers360",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 11 Sep 2025 09:19:20 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.465202+00:00"
   },
   {
     "id": "a40ca150fa152469e4755b045c23ff42afebfca7cb0567b6958697b01813c68b",
@@ -4547,7 +4807,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 11 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941018+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417875+00:00"
   },
   {
     "id": "bbc2aa138613aa0e384a90d356c80a3a1d6c15f2d135e228b5399f8b97706c93",
@@ -4557,7 +4817,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 11 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941757+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418428+00:00"
   },
   {
     "id": "fe5cad38a39329ae42b3ff707f175ee44bdfa81250f88a4354affbbcf1910aae",
@@ -4577,7 +4837,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 10 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942205+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418732+00:00"
   },
   {
     "id": "8af3ee86150895386ee1f9371bdfe4b97c36eb9f6bd3e4703ce4d2e082ace1c8",
@@ -4597,7 +4857,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 09 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268212+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870978+00:00"
   },
   {
     "id": "013acac99b76ec266bcb64e9e9b7ce8e05290f4d83d6fcc8f8bfc3c23122b64b",
@@ -4607,7 +4867,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 08 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268003+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870811+00:00"
   },
   {
     "id": "40f79bad1d94c06b2fe3678a0bc59f972ba4d5c5477ef80ecddd61f923f454a2",
@@ -4680,16 +4940,6 @@
     "fetchedAt": "2026-11-27T01:27:13.495120+00:00"
   },
   {
-    "id": "89f5e674398ab5f0dd01773ae5475d06f89fc7c22d43143d954734cb2c0b3202",
-    "title": "AICTE launches applications for Mitacs Globalink Research Internship 2027; up to 300 Indian students to get .. - ET Education",
-    "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOZlBoa0Nhb0lybVVwRnpXd1pldkZfbGE4bldpSDA2bTlZc3VPQ3IzT1EtYm1UeGV4WVJjNXl0M2t2TF9pM0I0a2Z0NFZ1R0JiN1NGQ2FvTjNiQWFCQVRncldXbzFOQlhmeFpvMGdxd3VRS2hVaF82LXJ1dGVRblpzQ2J3Zm1MLV9NaC1BQllzRE40THU3VFpnZzBSSE9NSkFIRlMzb2ZobTJiQklfZHFPX2U4emRDTmNzamNVN05NUUhhck9XYzhONkxYNXdzODhFUzhtVVVIN1Z3WjhVU2VibzhKczlkT1JaZmtpUksxVTBXMW9HWGNQXzY5RzRSbjhOMHNLaE9xdkhjMEpnLU1wdlptS1d0NERYQ1hlbWk0VXZYWTNDLUlfOEFkUG90ajc5cThBaEc1LS1fYk9jSHZaY9IBxgJBVV95cUxQakpveTJJMWFaUnNGMmc3Rlo0N21GMWlRcC13MWhHNjJ6bUtUcjl2Ym9kMklFeDNmYUhhdUExWFJ3MXFmNlFrUWRjVUZwaFNjS2FVemRZWndObTdCVnNMalppeUd5MEpGN3B1QW50cXNvOUxWc0FSWGYzN0hJb0NLMjFpSjZkSFlySWJzSmc3Z1E5RFZXOTdjaldfbERJeUFXRWRoRjdZYnNDZGFpU1FQaWlJOUE1dUFlYTZkT0RTZFF2Y3lSbG12Z05jSGFvMUh6WHV0UE0xNzNvLURSNEVBSDJhQ1d5dll4bEVDc0N3TE5PSE80YmZJdVdZOGRfdWlzY0Z4Uk40ak1ycVdYc1hNX1pwNzBQNDhhVDFiMWxIUnZSRk1KNFhKNmhBaWVxbVV2Z0gzLVdPQlJkR2VSM19vN1ZwMVdJZw?oc=5",
-    "description": "AICTE launches applications for Mitacs Globalink Research Internship 2027; up to 300 Indian students to get .. ET Education",
-    "category": "Internship",
-    "source": "Google News Internships",
-    "published": "Thu, 06 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.943243+00:00"
-  },
-  {
     "id": "7937f0049df4cfe5595a95ec35e5b4d180002e1a044a0ddd68f681885539672b",
     "title": "Internship at Vidhi’s Karnataka Office - Vidhi Centre for Legal Policy",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xeWM4YkcwdWRkQzJNY0FoQkEtYmlPdkJfbTJ3Y1RrOW1yY2gybEpkcDFvRUlzbUlxTm9Uc2FDNjFNSWRvbUJzQVdRTmlFYWFUZmJpNWJzRWlwTC1wRDJzcjlMeDg2Y1pGQ1IxWWhneHRWZw?oc=5",
@@ -4707,7 +4957,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267909+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870703+00:00"
   },
   {
     "id": "f701ffa288c6c28aa26719001caee080c075887c7e0505ce0648d08b77c3f2c4",
@@ -4747,7 +4997,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.269130+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871693+00:00"
   },
   {
     "id": "bf2b8cfb9ea6eaa66101fd40dc49800ed6fffae3918d8a9ec7404748ba776dec",
@@ -4778,6 +5028,16 @@
     "source": "Google News Government Jobs",
     "published": "Thu, 04 Sep 2025 09:06:37 GMT",
     "fetchedAt": "2026-11-28T14:58:06.567730+00:00"
+  },
+  {
+    "id": "12958764797d2d56a451bf89054ab6066de57e16dc2289f779824306be264c5a",
+    "title": "Government Jobs in Rajasthan 2026 - Police Jobs, Teaching Jobs Recruitment - Careers360",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XQzRSbTJaUHlBb1I1eDI2UzJlaU0wSUl0eFQyNXgtV3NvR2hRWWJOYWdmSHpaclBhWS1fME1wSFFTOU81SV9GT2tZbU9lbzd3MEZoWGtUeC1FaVYyenpPSFc2LWVrX3E5Qnc?oc=5",
+    "description": "Government Jobs in Rajasthan 2026 - Police Jobs, Teaching Jobs Recruitment Careers360",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 04 Sep 2025 07:53:58 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.465218+00:00"
   },
   {
     "id": "8b0920f265a4cfb918ae4f66b2f431a0f7ee807acf1aa61b04c103fdd8743a10",
@@ -4817,7 +5077,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Thu, 03 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.866781+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464199+00:00"
   },
   {
     "id": "6957c9783d0467d7077e87077001d389bb824bad1b8a9cb67813eaa187987195",
@@ -4847,7 +5107,197 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 03 Jul 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.269233+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871773+00:00"
+  },
+  {
+    "id": "c1e059258a19bbba30825b35339918d047f0e44636ef9aef3c0ac243f2aaede3",
+    "title": "SBC Exports Recruitment 2026: Walk-in for 2 Junior Research Fellow & Technician Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbDFHVW5JNTcwUjdQbnhCTjJ6SVo2NUlkN1V1SmFPdFFrTW5SMkRkLURzaVlXZUc3Y3BEMkg1N05yTlZ3a1Q3RS03LVkwTWN1SkdhWF8wY2FHSVFHSHJWdUp1Z1NtUmhMbkMtcUJDSWhyLUZ0bWhMS3czM1pFalNzOVFyRnZFeGFjcFROSl9LdHh0aHNhc0hsQ08tYVYwRmR5R0FtSmRCSy1ZMnZU?oc=5",
+    "description": "SBC Exports Recruitment 2026: Walk-in for 2 Junior Research Fellow & Technician Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 19:00:27 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464404+00:00"
+  },
+  {
+    "id": "6d2630d7a7d5df796fc5c557a3881fae60946a925ad00c444691152d938ee956",
+    "title": "Embassy of India Marketing Assistant (Commercial wing) Recruitment 2026 – Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDZOMlhBcFlHUmJqN0dyRG5rUUg1QURJTzVpTmFka1NLZG1HWS05WjF4UGdjcUFIRXlsSTVtVExKZ0hfV25sUGFTMlZaei1tcEtDQ0Z5eWJram01SXJZRGVncW1SWlhieFBKejRCLXl4MmFUTVAwV1lnNFBkV2EtTmc4M0hYRDVpUTlneTFyb1Q4UVZsdTRZRGpreDFhNE1KN1BIQUNoMDhxNkJYVGtFalpSVGYyQQ?oc=5",
+    "description": "Embassy of India Marketing Assistant (Commercial wing) Recruitment 2026 – Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 12:30:15 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464384+00:00"
+  },
+  {
+    "id": "850f8d8a950811057c1bcdeb78c44e95faf4cc339f5ba7a070fca1e095fe3084",
+    "title": "CEPI Upper Division Clerk Recruitment 2026 – Apply Offline - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS3pQYzZKQTR1ZU9OWklvTDdscXNGbUw2MDlqX0Z6SVFHTWNTTHFNbVhqS3pQSFFEcE01ZzA1UGk0czhZTnp5RDMtdzZLUEFXTUh0VmpNTnlHRk9wYVAydmlkNU9SWW1SUDdMZmpZSjk4TWhlZVV3WHhFcTZ1eEl4Sl9KU01TTDU0ZDBPdThfeTJFT1RhTUR3?oc=5",
+    "description": "CEPI Upper Division Clerk Recruitment 2026 – Apply Offline FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 10:40:48 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464529+00:00"
+  },
+  {
+    "id": "eaccb6ee425350aa3287f990dadf948300feeaf1dcb5812e512d3a896fd4b892",
+    "title": "MTDA Recruitment 2026: 5 Posts, Offline Form - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkUxeFA2d3o0Y25iYjZRTWc1NWJXZXpNOWxkZlRnSXpNMi10aFEyVHB2bm5UbF9mUWdPeFl1d1o1UlRuckdMSHZJV0YtUUl3bmpaZ1ByQkktTGE4RWhidVo3Vm1aelA3MjJrSXQzUVVVeVZaVnZ5VEZJdGpCc2VBdEc1VzVwNzZYRWg3OWg2SF9oNlFXYmM4emY5M2Qwd29iVVdzSzhB?oc=5",
+    "description": "MTDA Recruitment 2026: 5 Posts, Offline Form FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 10:00:37 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464483+00:00"
+  },
+  {
+    "id": "e2deaaf3486201e9e7710361eae7f7eac8f401747ac1ec017783c70e4a5e8880",
+    "title": "MyGov Video Editor Recruitment 2026 – Apply Online for 1 Post - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUM3NFV2eVNTT3ZGcm1VVExUaGpCWjhOdlhZdG1nSERpejVpY2xVWHVaTkVzTWFCVnl5b0pQdkQwNXhLVGhwSEIxNjF6Ul9jZGxxLTJRSDFpaWZoWEEwZmR4UnZweG9BUHRiUkIydTZ6RGh2M1Z2VGV2eUlLd3BkQ1ctdmczOExl?oc=5",
+    "description": "MyGov Video Editor Recruitment 2026 – Apply Online for 1 Post FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 09:46:39 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464453+00:00"
+  },
+  {
+    "id": "983edf7d85c209d81394583ba095de67983b23a4f147da3331d76c66b2fe8d66",
+    "title": "ICSIL Senior Project Associate (Legal) Recruitment 2026: Walk-in for 2 Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc2VKbFR6RU5hV0JiVkdqTFIzSy1OMVVWUTh6RXNzNmIyWmp4SUF6WXk5Y2ZITVZaTEVpM1RNaGJQNzJjVFBrSFZiVnNrTnFMdTdhU0RyeVpNckxlMGk1OXZycGtjZ1dqSGhxT1d1YnNDZGJJUW4zLWtBQ0xJMjJQczRXXzgtcFVqczV0bmtVN0NrQTFOdHVsazhIZHRITlNT?oc=5",
+    "description": "ICSIL Senior Project Associate (Legal) Recruitment 2026: Walk-in for 2 Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 09:30:13 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464514+00:00"
+  },
+  {
+    "id": "d80c365c92ec8e0ec78871ee97094bd4f4cc836abe885da345ee79c459997a5f",
+    "title": "IIMT University Recruitment 2027: 5 Vacancies, Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaThUOWFlZWhZZi1Qb19kN3ZrYUlZM2FiREIwY1ZXTV83ZGcyb1EzcTdZa0dzZGRjTWY1cnFXZkxJbXNaZU03SHVzSjVNNFFmRklsTUtBMVRiLXFEOFFlMDBTMk9Ya1A0UHRwak1RMlVqdnl4dmNKa2NYOW1xY1pzOWl3cmJVNzRGUkQtbVZleVFKWi1WSHpwZ3BONmpzMFU?oc=5",
+    "description": "IIMT University Recruitment 2027: 5 Vacancies, Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 09:10:28 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464577+00:00"
+  },
+  {
+    "id": "0dfc990b87089d05f5acf5fbe65cf1194486096f788f8df72b9da719cbdb463d",
+    "title": "BECIL IT Executive Recruitment 2026 – Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa3c4YzFwUUl4dnNGRjQ0eDFjT1U3aDhPTGdrMzh4TExtMjZhTHRkazBURUlJUlNQQmQyMnVnX0pLOE8zNUl6ZmRtZXpDLWI3SmhSWHI0Rjg4dlVhMjFFOEctOFhqd25mQllpcDRGLW45dm95alhXUlJDX3NiREFURUhwOE5Ec0dF?oc=5",
+    "description": "BECIL IT Executive Recruitment 2026 – Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 07:40:27 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464468+00:00"
+  },
+  {
+    "id": "0994b3f5b61694263fb1c590d1b489a2a1b5222122b9590c745ffac2492a6220",
+    "title": "JAU Recruitment 2026: Walk-in for 4 Vacancies - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0tiaXlHcF9rX25xc3VDaEpEVVZqTHJYWjFGMGF3ZDduZkgwb09lb0NlRG9uVHF6VkQxSEtrM0tITzRfTW5yUnVRVXZHSElCeUszcHRDZldwdWR5ZEE3dTV2YS1tZUZkOWVCRl9OSVg1bzBqelRXWndqbS1KcHF2MXFBenk0dlVCd0JuUmhvdjB6X3Myb1dsWElVTkxkRG5aOVlF?oc=5",
+    "description": "JAU Recruitment 2026: Walk-in for 4 Vacancies FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 07:10:32 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464418+00:00"
+  },
+  {
+    "id": "aa1d28e687d3b4b40be73f3509ecc54ed2ae697f38ed9afac077c18ce03e7e80",
+    "title": "TISS Senior Executive (Guest House and Event Mgmt) Recruitment 2026: Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2hoZXNiSTMzQ0U2QjY3djdvaWtjTk9Nc3dWMEFOSGFWSy1ETFE4WDRPckpSZ1dwVXVzbllkUGZ3LTc4LUtXOUJnQUFhM1Zpd3UySG02Uzd0d3lXQ2JvLVBoY2x4WE1iaG5XV3FrUlM5UzRpd3Z1azhWUU9MQWtwT1JBMDVIVVo1d1o3Sk84RmVSSmVCQ0F5WG9Ed29mcUVyV25oSVUwMzZnMUJCZHRxVg?oc=5",
+    "description": "TISS Senior Executive (Guest House and Event Mgmt) Recruitment 2026: Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 07:00:17 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464545+00:00"
+  },
+  {
+    "id": "066a4fc9515f832dda8996f71343eff9006e6c78be47f078216270c0a47515cd",
+    "title": "NMC Announces 51,121 Internship Slots for Foreign Medical Graduates Across India - Bold News",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTlA4NmZuVmdmaWQ2X2MtNmEtNWVfVVJpT0x5eUl1OFA3cHkxRDdqd1hYMm1nUy13a1I2TTU1b1NNQzFtS0YxazAxMXBTREhnY3drVWl2X2NDcWJMN0hGMlZtT2s3Yy1BV3doQnZtWURkVm5pMXZNdE03UzlhNGRvUzg1dTBVcW9LSks3OVdGNUtZQUVWSVVMeHV0OVVjSS11VDNRT196dmE5TUU?oc=5",
+    "description": "NMC Announces 51,121 Internship Slots for Foreign Medical Graduates Across India Bold News",
+    "category": "Internship",
+    "source": "Google News Internships",
+    "published": "Thu, 03 Dec 2026 06:43:52 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.417637+00:00"
+  },
+  {
+    "id": "6e2ba1f14a13ff84d1cc17d4eda96afd5ebd342e623cf5cc500054afeb3fd958",
+    "title": "ICAR-IIOR Young Professional-I Recruitment 2026 – Walk-in - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRlYwX2JpOThvSTlMcXNOSG9jX0ZQWGpsR1lmeExudWR1bkNMS2JBY1JTZnIwNkE0NnhfMHRvb0Z4YzJmRWpnV1FwOVNNMC1tV0lXbjJfU1FCZVhxSkdCc0lVSlZ3eTkzZFRWdmMzTEN2d3k0eGZ2b0hjNGhlRTZ1YzQyNTZac0FIN0hMVVFETUNTcENYdlpnZw?oc=5",
+    "description": "ICAR-IIOR Young Professional-I Recruitment 2026 – Walk-in FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 06:30:14 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464498+00:00"
+  },
+  {
+    "id": "8cd3856cbe4266dc6e1f4c95c69c2a1d414331a21aa9d7f48513eccc985bead7",
+    "title": "CCL Apprentice with 1,181 Vacancies: Apply with 10th, 12th, ITI & Diploma - Sakshi Education",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVW1taXVKWmx6cEVuYnBnQkFyQkg4U3h6dm1VTm9tLS1YanFDa1dOVFJWY0hVZHJoQzk0QWpBNFg4NTVZb0k0c3hpZUo5WFIzaHE3clAxbnlFTWNQRTZTVnRyYm9GbzBOZV9Na1lfb2d0aUV5TkpIeTFvNUhURTJpOUdHOHVEWWFBVEVkV19KZXZjTTJ2Y29iYlg4bFEyN0poeS1SUTR1TXU0X0V0c0Vib1o2NUZfRVk?oc=5",
+    "description": "CCL Apprentice with 1,181 Vacancies: Apply with 10th, 12th, ITI & Diploma Sakshi Education",
+    "category": "Apprenticeship",
+    "source": "Google News Apprenticeships",
+    "published": "Thu, 03 Dec 2026 06:09:34 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.871315+00:00"
+  },
+  {
+    "id": "141d4567f403f2e09d477e265a62d2825860fa0929bce8a46fbe068528781f6e",
+    "title": "RITES Expert Recruitment 2027 – Apply Online - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSm5LZkF5THdIVS16WEdIbjU1a3U1ajdaRW1mWkppcFNTaVdmQ1UzZnpCYm0wb2JsUUQyVFJuZjQwejlLVVRSek85ZXpSamFjdVlpZEJoZ1kzazZ0NlE0dFB6Vl9TNzQyb29QSS1GNWNZc0JKa19RYlZUVGpmYWlNZw?oc=5",
+    "description": "RITES Expert Recruitment 2027 – Apply Online FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 05:50:13 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464592+00:00"
+  },
+  {
+    "id": "26b434483e3a3b8e5cea6d5a784ed59800af03659e521bb5c878e199c35afbe7",
+    "title": "Petronet LNG Recruitment 2026 - Apply Online for MTS, Manager and Other Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTEJHODJfcGkydUgtdEROT1ZkYWdSODc1MGtRU0FYX05kcjRpeEJlejAwR19qVUNpZVJLNFp5YXJibUN2dlRCRzJwSkJmY2p1MzNxQ3dGcUFBT1RDX01FZG1rOU5Vc2FBVjJnUF9USXNJSXd6LWxNemRsdUNIVWlrNTNPbnJnNy0xc0tOMG5mY2tvdHlWdFo2TXFLNTRLUGRMMFcyZXNn?oc=5",
+    "description": "Petronet LNG Recruitment 2026 - Apply Online for MTS, Manager and Other Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 05:33:01 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464608+00:00"
+  },
+  {
+    "id": "8bde0f2691b9738f9423079aaab9727773a34035c6c4db2983ab661ec92fc28f",
+    "title": "UBKV Project Fellow Recruitment 2026 – Walkin - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbnRrYVdOSF9vUDhyME1nN21HX244WjdFZnhBdVNfTF9KeE93M1ZVaEM0d2NXX1Fzc3RVSVZNUzFXWFlMN2VhRFFpcnozcjIxaFVZZ0kyS3VKS29Ia1FmazI0VFYxQldUTVl0R096U2xXUldJU2NBVEV6QWx6U3phV2NSVml4T29yY29wei1wYzdXMWc?oc=5",
+    "description": "UBKV Project Fellow Recruitment 2026 – Walkin FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 05:26:39 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464622+00:00"
+  },
+  {
+    "id": "7f645e2d7e300df655d995ee957a516f5a96f2f39079114364d31df18a2025e8",
+    "title": "Visakhapatnam Port Authority Senior Assistant Traffic Manager Recruitment 2026 – Apply Offline - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZl9tU0lPVnVZNjhoUzRwa1JZTEFQQVIyaHpMYk0ySlJiZVV3U1l6azljVnROcDBxZDQ4Z2RzU1JEVHl4dzZFdWlncl9YdU1FbWpxMFR3c2hrcEZCNVVKenIzeWRwZ0NUZlZoZWN2Z1BiMmhoak5PeERNYzZzQjkwV3Y4Z25Gb1M1b3kxNU1GbFoxOTFSQVVMVXl4QWFhWTBSR1hPeDVnZzJ4WldZR2ZxRFlNMnQyS19ldnppSkRCZHZBbWhiZGo4VVFQWTd2bHBZNm8tTw?oc=5",
+    "description": "Visakhapatnam Port Authority Senior Assistant Traffic Manager Recruitment 2026 – Apply Offline FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 05:23:49 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464563+00:00"
+  },
+  {
+    "id": "85e915a8877444d3c13f4889cba6192fd5999b269ca49098cb735fb1dbaac9cb",
+    "title": "DIC Recruitment 2026 – Apply Online for 2 Lead Developer, Database Admin Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3hsWFdkNjg2M3paSFczbTJxY0loNVBFVEtaODhHbExVMDVZVnZDZGUyYmxsTnJmd0JsdmotYkRqMHJYRzFoM0ZmNW5jS0dIQWJKZWdmWE9kV2REY1VyUDZlamp0UXlaZEtEUnB4U1pGNnJFeEJvWERqRFNRM1BQaVVtdzFVWmZ4YjZiajdEcHNrQTZCNkJURGc4ek9zeERodVBTVFlCdFQ0dUZVODNOOEk4TFRhdm5OdXJaZVNn?oc=5",
+    "description": "DIC Recruitment 2026 – Apply Online for 2 Lead Developer, Database Admin Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 05:16:48 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464437+00:00"
+  },
+  {
+    "id": "cebbac419dd2a3cab217aafda51871868badcb37d9ff49b16dba86fca7026376",
+    "title": "DHFWS South 24 Parganas Recruitment 2026 – Apply Online for 153 Staff Nurse, Community Health Assistant and More Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONVlLU3FQdDRISlhEcnFObE5QTmdrMHgyb0VBYzgzZlR6aVk3MnpJUUM1WjZaYVRYWVE4ZVFXWjgzUnkxUFdXc3FJWFgtUlZBblRlNkdjRFFwMzFVSEZCd3hHX1NRUGVtNy1UUTJEd0ZhX0VuU0hkdVVkUHQ5Q0J6X0tsWm1PSjBsZm00NkR1WUNOSkkzOHlUZDRSbTBFd3lQRWVRckpxakpnZTE3eXRDaUxVSHlwTWd5dFEzR0RXWmpwZ3hwdzIzdGdVVVJmQU1tSjFCNTlERTFvNzJJZGNrdVVuQ1R1aVpiZnF5ZDMyOWpySjA?oc=5",
+    "description": "DHFWS South 24 Parganas Recruitment 2026 – Apply Online for 153 Staff Nurse, Community Health Assistant and More Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Thu, 03 Dec 2026 04:38:03 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.464645+00:00"
   },
   {
     "id": "8fb54ebb62b6d89e2bc8d83c485ba1917d9614c4dcb8751800c83903cb434c39",
@@ -4867,7 +5317,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 02 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267767+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870610+00:00"
   },
   {
     "id": "97fcecf3359ede941d8b8bdf3e222c50b1a4406b7912bc39a5b16dc1f5362283",
@@ -4877,7 +5327,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 02 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268728+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871402+00:00"
   },
   {
     "id": "4923547e7c5d44130643f8a09125fcecd7a3e2f7c60a58d9511792d4bd863fd0",
@@ -4907,7 +5357,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 01 Oct 2026 15:27:16 GMT",
-    "fetchedAt": "2026-11-27T01:27:13.493852+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418244+00:00"
   },
   {
     "id": "83696acd52c10185fd8083bc5dcfeaf4ca18ef607be2843f0bf10205e814b2b0",
@@ -4917,7 +5367,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 01 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268114+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870884+00:00"
   },
   {
     "id": "1a9ae44888b112c5e17dc0b618db1bf8217c345f976bfe2754d65dbece93f05e",
@@ -4927,7 +5377,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Thu, 01 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268957+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871578+00:00"
   },
   {
     "id": "d5185e0657eef147a794a49b96a65c49d4ffd10aa91658fb4637f7e16881af5c",
@@ -4937,7 +5387,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Thu, 01 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942793+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419144+00:00"
   },
   {
     "id": "bb291b274bd91007b066cc9fe7dcfa0a2eb581693558f0eef4a6e98dbff8be55",
@@ -4967,7 +5417,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Thu, 01 May 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348664+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897270+00:00"
   },
   {
     "id": "34d135bcd431493e7d8483ca2f46138ec078afdf7f0c5460b98dfec2298a238c",
@@ -4987,7 +5437,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Thu, 01 Apr 2021 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349802+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898067+00:00"
   },
   {
     "id": "ee15357d3f213e801c2acaba9b0fa4a3544f66012fc16ea4eb7172238f60ad3b",
@@ -5027,7 +5477,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sun, 29 Mar 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941476+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418273+00:00"
   },
   {
     "id": "3115ac793cbd5e53796b47a3e4fff5cfc3fdfbd815c6f2fbf69f4c9dc518b03d",
@@ -5057,7 +5507,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Sun, 26 Oct 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350002+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898150+00:00"
   },
   {
     "id": "66e79d3c0e37bacb5340b4d6723864a509e1be9a5fe3e8620a6e7de0af933ecc",
@@ -5067,7 +5517,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Sun, 25 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348522+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897182+00:00"
   },
   {
     "id": "8f78c83ebf5fa2e6530d2c99121cdef9388634b6f06782b995a68f1e1db5ad16",
@@ -5087,7 +5537,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sun, 25 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.943108+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419319+00:00"
   },
   {
     "id": "d10afa95c89f2b76b2f90261a2f14fbba17811def631e3e4df35382e220b5eb0",
@@ -5097,7 +5547,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sun, 25 Jan 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941174+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418006+00:00"
   },
   {
     "id": "0d3c9e17b09b8d5bda22b7be2644871f7e8ab4d507e0cf71f0f70329adafbb2b",
@@ -5127,7 +5577,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Sun, 23 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350337+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898365+00:00"
   },
   {
     "id": "6ce84b29b7043d2e6f7ca3d577c8084d4923f9f21f831b8334e688889bb91bd0",
@@ -5157,7 +5607,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sun, 22 Nov 2026 16:51:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941568+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418327+00:00"
   },
   {
     "id": "0c9f4958625022d29581407c72545307515de270d953cdc1980cf9c4e0a75a79",
@@ -5168,16 +5618,6 @@
     "source": "Google News Government Jobs",
     "published": "Sun, 22 Nov 2026 09:40:23 GMT",
     "fetchedAt": "2026-11-23T17:14:40.474051+00:00"
-  },
-  {
-    "id": "ccc7f81952e063fc6595af61656689ef4d7ffd4d8eabb920ec01a1a45172da05",
-    "title": "Assam Jobs 2027: Latest Assam Government Recruitment Exams - Careers360",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CcGF6VDNWcE52QWZnSmp4aGlxbWxmZFJrUEFSZDBTWVhHOFBNTXlaVnhobXR4VXJ0Y01pR3JyRF9WZEhsM2ZOcU51MGd6aG9LcEtJTVY5aEZBUk51ZFZTbDVFQ1M?oc=5",
-    "description": "Assam Jobs 2027: Latest Assam Government Recruitment Exams Careers360",
-    "category": "Government",
-    "source": "Google News Government Jobs",
-    "published": "Sun, 22 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.797007+00:00"
   },
   {
     "id": "fd0e46aeacdaa938fd3f3f089f6fde836588787cbec5fd8d691315a94dc65833",
@@ -5270,16 +5710,6 @@
     "fetchedAt": "2026-11-30T18:13:41.514407+00:00"
   },
   {
-    "id": "d6712e9fd9828692f8dfd93defd116929a3f0432124bb72428997457aba0a083",
-    "title": "6 Popular Government Jobs After 12th: A 2027 Guide - Coursera",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TZHI3VW44UVY0VjRVQXpZZHJvMExXcWQ5RDllV1ZzaHhzZzFrN3dPYkdoSnZHdHJRaXNGeWdrUENYQWRtMHFVMzBWWTZ0Rzh3d0NmbGxKUTlDTEZjSFFXSFp2ZTUyaE9xUllER25qU0k?oc=5",
-    "description": "6 Popular Government Jobs After 12th: A 2027 Guide Coursera",
-    "category": "Government",
-    "source": "Google News Government Jobs",
-    "published": "Sun, 16 Mar 2025 22:20:07 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.795819+00:00"
-  },
-  {
     "id": "5594808d6bda5ee87b5a50a810d2c3372156ba6959821404e69b77ffebe002cf",
     "title": "Why the craze for government jobs? - The Hindu",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV0o4NGxmWVdJbDlNZ0dmalFaZWFMbFd0anJjT01mclE0UVIwTHJDNmhhUWpHWWFmRHcyLVJhOG1CZ21qOWhfTERDTkdfcDBBWnNuMVgxRkVTemxIMlp1cVBnal92N3pHVWJEQUJSTUhPUGxtVUc0Y2VwMjZHR3NvVjItam1heGZOanBlMzVTOE9WSWlYaFItMkVtTjVDQl9ERkpvcjJCb9IBrgFBVV95cUxOaUEyTnJwX2pUdHJvMUxFS3ZFcWYyV1dzYnNLRkhCTkxURzNsZVBmTUluRy1lU2pRb2tDczhNb0c0c053Q3J0ekZneExzNF92QnpnWWp5NW9yalhYNVhlZzlaM2xMdWxzR0V0YzR1cy1UdDQ2ODNJZkQ4a1l0T2pWQjZEUGx4aVhwLUQtcTZaaWVMQjJmbmUxSmdUbENIWTZSdFVGQmg5cDAzZ3RXVGc?oc=5",
@@ -5287,7 +5717,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Sun, 15 Nov 2015 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350081+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898196+00:00"
   },
   {
     "id": "c917c532048fb15df6e79c2aaf63618e926053dcc379e51c06e10d84ce9fb3cc",
@@ -5327,7 +5757,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sun, 07 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941506+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418292+00:00"
   },
   {
     "id": "ec0a44547e7b9aefa08f49dc8598ecb5507ade6fc430f8fd356a0ad313ff7558",
@@ -5337,7 +5767,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Sun, 06 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350401+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898408+00:00"
   },
   {
     "id": "93f175214cbc6c1c49935af689a94553eea106d0563055375636480b6f0012d9",
@@ -5357,7 +5787,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Sun, 05 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349456+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897849+00:00"
   },
   {
     "id": "6856f196a6087b2cda4264c963888a16ce5cb5f4cd35c345423990cca616d74c",
@@ -5387,7 +5817,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sun, 03 May 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942845+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419178+00:00"
   },
   {
     "id": "1dac0ec35d8eadc66ca13374865e8bde5efeebe852d7d8be5da98a504a58ffb3",
@@ -5477,7 +5907,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Sat, 31 Jan 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268489+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871203+00:00"
   },
   {
     "id": "8f61a00b95111bd74c462337aea59b772efcb16f94b806e7361ffc662db60353",
@@ -5527,7 +5957,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sat, 28 Nov 2026 11:45:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941366+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418477+00:00"
   },
   {
     "id": "fba4cbc6aca856eae5a2e22f62f07d49b2954780d3d3f339dc814ae2e0e8f7dc",
@@ -5587,7 +6017,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sat, 28 Nov 2026 08:50:19 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.940607+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417655+00:00"
   },
   {
     "id": "b54b557eca38ff215c3fb97aa046450275dc4106a0c26811a20708f016bc86b8",
@@ -5657,7 +6087,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sat, 28 Nov 2026 05:55:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.940635+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417693+00:00"
   },
   {
     "id": "9850948c58d01fbc0febdd8895cc22ebb2b5f8d15348f5a265172eb25d35ec55",
@@ -5717,7 +6147,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sat, 28 Feb 2026 12:16:51 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942493+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418996+00:00"
   },
   {
     "id": "1c8c1887e8da2df655b775b59f65aa1f2538f683bf311cd23c30c5e48598d613",
@@ -5747,7 +6177,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Sat, 27 Dec 2025 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268261+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871077+00:00"
   },
   {
     "id": "66349036d2f037414faadf66dbe0706d77d06b028525fe33876bc2d06fe2d052",
@@ -5767,7 +6197,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Sat, 26 Jul 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268556+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871249+00:00"
   },
   {
     "id": "f0e9c82c5fd3c6cc49e22eaeb0b5ce30e2931f516966d43fe898ebc431391f1f",
@@ -5827,7 +6257,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sat, 24 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941908+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418564+00:00"
   },
   {
     "id": "61ed4218826606157bd3af2b88c23489c674843afd916fd4bcff44344011bd6c",
@@ -5857,7 +6287,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Sat, 22 Oct 2022 07:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.795847+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464363+00:00"
   },
   {
     "id": "f9b7f2b7a7a6c6dc967bed3de5a374a985683db8451ff42c1d4ca2e6f9f3103a",
@@ -5867,7 +6297,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Sat, 22 Mar 2025 03:49:28 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.797188+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.465252+00:00"
   },
   {
     "id": "26ed95102fdcef3080f9b813bb3dabca63d67ed63d68783e8ab3de56c7ebc8c7",
@@ -5948,6 +6378,16 @@
     "source": "Google News Government Jobs",
     "published": "Sat, 21 Nov 2026 08:29:46 GMT",
     "fetchedAt": "2026-11-22T23:10:06.225559+00:00"
+  },
+  {
+    "id": "aa89deb225ca0bbfd4c5ea7f4118158a900506096613499d27385a870820be69",
+    "title": "NMC moves to ease rules for foreign medical graduates, clears stipend parity across 5 top institutes - The Indian Express",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQenZKY3MtT2sxckkwcW8tZWhtX0NhdWEtYjAzNTJMM0RPYjBjVTR4ekJZVjE4WGV6NkVwY1Z0U0EyMXQ4TUs3VDM3dFp0enJ0eDZrWFg4dmhjYUY4cEluUW10UXZNVkp0c0duNWc2OVRjNjkydXd0THRIbUpTckRpZ3BySE5rc3luWF9EN1VBazZuRWZsX3psSDRBMnZlVW9Gb3AwNHhFTnhkdW5wV2JkcF9sTW81NnFNR0s4RkJfNEwtNU1VdWExVHY2cENPcFJRN0lpRS1BMFdPd2NKb1M3VnBlSHR6Qm1q0gHvAUFVX3lxTFBvM3ZFaFhGZFM5ZHlkbXcwQUZGMlpHZEwzRVVZQkFxNm84bGE5cmRkaU12SWRnN2VybTh4QlpkZVctWG5ZZDFLYXpiQkdvSXRBYU52SmlGNzZ5aWFzdUpyamhwT3FDMjhnMk5MRElESVdkWUpMN01Hcm1oaktfeW51T0F1VkZudFRmMUZwcmQ1TDFMNWVFa2FuUmN6VW5VYnZseVBPclFqTE1pSDllUHRXZlRiaUlWVTdfbmkzNGUtenZHQzJDQnVMSDV4b1BtZVdEUUdlQjJReDV4VWlYQWhQRk5HdFItYkJmSEJuWmpV?oc=5",
+    "description": "NMC moves to ease rules for foreign medical graduates, clears stipend parity across 5 top institutes The Indian Express",
+    "category": "Internship",
+    "source": "Google News Internships",
+    "published": "Sat, 21 Nov 2026 08:00:00 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.419093+00:00"
   },
   {
     "id": "37710ec629d33bec8cb4de5f80d0771f693e3edf9fbe97018de9feb7029df561",
@@ -6097,7 +6537,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Sat, 19 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.866685+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464106+00:00"
   },
   {
     "id": "a725a616ae36c347856045fdfe7dcf142ff1e674202c1508a8a1311f30bf515a",
@@ -6137,7 +6577,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Sat, 16 Aug 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348979+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897420+00:00"
   },
   {
     "id": "b10f57c3521fd11e8b4e09e74bb47a1234aba7175bc91c4ab2a798558dc08138",
@@ -6157,7 +6597,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sat, 15 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941228+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418076+00:00"
   },
   {
     "id": "907f7a15735fc211ecdeeca2455a9f05750759f36e690f7b8f99ce41ed0eec90",
@@ -6217,7 +6657,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sat, 11 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941669+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418357+00:00"
   },
   {
     "id": "c925af2db03e5e92e3d2781515a712ad2cdbc32bc2094215d32edb95da882ea0",
@@ -6247,7 +6687,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Sat, 08 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.797085+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.465054+00:00"
   },
   {
     "id": "43a3d2ee69fdb0429a4741d6d748edc21f5e54f51fcc995b310ae362b9d8464c",
@@ -6317,7 +6757,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Sat, 04 Oct 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348575+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897214+00:00"
   },
   {
     "id": "fa0fa3f539960612bfff945b57ea0ce284079fe1985411ff1f6306d544111662",
@@ -6327,7 +6767,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Sat, 03 Sep 2016 07:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.797030+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.465035+00:00"
   },
   {
     "id": "1136d508318c8bd95c672ef0dea76ca510f549ba1b4f508ef88b922af403923c",
@@ -6347,7 +6787,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Sat, 03 Aug 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.795795+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464344+00:00"
   },
   {
     "id": "a06432a4a89ed2e7440008661b43d97f75d5bad9ea7f8baf8c42c3f0089f9cb5",
@@ -6357,7 +6797,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Sat, 02 May 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268328+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871093+00:00"
   },
   {
     "id": "01bc88d68960ada5717c2a9f15d57585f775674b362aac30d510f693587192db",
@@ -6367,7 +6807,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Sat, 01 Mar 2025 05:52:10 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268577+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871265+00:00"
   },
   {
     "id": "25b49790902b51d01323d84230b8f720748a95d676bdf40c0ad59bf551fd72cf",
@@ -6377,7 +6817,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Sat, 01 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941646+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418391+00:00"
   },
   {
     "id": "888b2d11a193c81a2cb70203424db9893e587728132969c8d23e5d22bf20ab9c",
@@ -6387,7 +6827,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Mon, 30 Nov 2026 20:20:23 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.796371+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464691+00:00"
   },
   {
     "id": "53123d79aab49dfef47568774c215d795d8b9a40c3a567a990ef1ed834730f72",
@@ -6397,7 +6837,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 30 Nov 2026 17:40:20 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268657+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871336+00:00"
   },
   {
     "id": "cb5f9c807787ca0a4f30dac9425bfaa11645c7fa7e82aea1ebf836031a988d2c",
@@ -6407,7 +6847,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Mon, 30 Nov 2026 17:08:52 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.940872+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417841+00:00"
   },
   {
     "id": "a7d365270965fe7728c1357a06466217a4f273e5f70009a49c1836a6f3f36396",
@@ -6418,6 +6858,16 @@
     "source": "Google News Government Jobs",
     "published": "Mon, 30 Nov 2026 15:20:16 GMT",
     "fetchedAt": "2026-12-01T13:59:17.796496+00:00"
+  },
+  {
+    "id": "a47f78002c3856408784948dd4ed381e2ff37b42dcebb2463eb822ac88d45282",
+    "title": "VMMC & Safdarjung Hospital Junior Resident Recruitment 2026 – Apply Online for 428 Posts - FreeJobAlert.Com",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRkZPNmhXdXp6WlVIc0lMdHpGMnVYSG9ESUhXenZFM1E2amJFdVR4Vk05UklxZmdTcEVlTi1EdHdLMDJVZVpBT0pOempjZUdSbGhHZE5MWmdYSG5CTl9WV3BLbHdUdnVHVVlFVXFRTmp2YVFfMWtscnI0Q19OREhQVXNVSUxuSXZIbGtDNEMtekRBeXRhSm80OTVEUlR6YUdoaER1bWY2ay1xb3hJ?oc=5",
+    "description": "VMMC & Safdarjung Hospital Junior Resident Recruitment 2026 – Apply Online for 428 Posts FreeJobAlert.Com",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Mon, 30 Nov 2026 14:20:12 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.465002+00:00"
   },
   {
     "id": "7fbc4694b24366d60806d702fae51e1ed2aba18fd762383200d3b86411753c4f",
@@ -6597,7 +7047,17 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 30 Nov 2026 08:43:30 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267572+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870486+00:00"
+  },
+  {
+    "id": "286ec387bb0a2ed497959ea34294c28950c63a6d44c04d0d7f266c3c5753e000",
+    "title": "Indian Air Force Apprenticeship 2026: Last Date To Apply For 446 Vacancies Today - ABP Live English",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2JDWk5ZXzdabUVsd0ZDdkdJUmQ4aUlkUGEwMXU3cGJsSkVMOFhhTEZZX21vaDhoSXFNUlg0YU1tLWtneHViazJTNkVqdENIZV91clIyX2tweHQybjlyMVRyZ1FYMTdQSlFPTThnczJuTFF4Q05PQlhlV2tjbTlubHk1ZXN1SS16ZFZwUDFiVFlReHI3eFQwVkhPVlRqRWNMQWxZRC1wd1ZqX3FxbnpHdzg3azVjWGVsYmpiWV84Y9IBxAFBVV95cUxQTDVtTXpoODNFRTAycFpSeGFxTjVDaFF5Y1MtZW1Ra2Rnck1wSS1MbkM4NGh6aTNrNGRKTHFRZnU4ampITU5pMmNST3JYNTZRMVZLN1Y2WGNvSllzbDdsQjUyZXJHZWozTmRWcC1MR0RuLXlLYnYxX3VtbjBKZGRLMkVpWmEtVmZpYlRLdTJyV1FJTkx6RVNVX3M3eDJBd3A1NlVYZzdUd3NBaHlGZ1dHLXpabUE3dVBfTGl5bURVd2dSdEE4?oc=5",
+    "description": "Indian Air Force Apprenticeship 2026: Last Date To Apply For 446 Vacancies Today ABP Live English",
+    "category": "Apprenticeship",
+    "source": "Google News Apprenticeships",
+    "published": "Mon, 30 Nov 2026 08:31:28 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.871353+00:00"
   },
   {
     "id": "8d58a77108cf24049aca45507c32906b369e7f6aa7fd53bd1af28f37986142b3",
@@ -6617,7 +7077,17 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 30 Nov 2026 08:21:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:19.099502+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870539+00:00"
+  },
+  {
+    "id": "d6712e9fd9828692f8dfd93defd116929a3f0432124bb72428997457aba0a083",
+    "title": "6 Popular Government Jobs After 12th: A 2027 Guide - Coursera",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TZHI3VW44UVY0VjRVQXpZZHJvMExXcWQ5RDllV1ZzaHhzZzFrN3dPYkdoSnZHdHJRaXNGeWdrUENYQWRtMHFVMzBWWTZ0Rzh3d0NmbGxKUTlDTEZjSFFXSFp2ZTUyaE9xUllER25qU0k?oc=5",
+    "description": "6 Popular Government Jobs After 12th: A 2027 Guide Coursera",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.463907+00:00"
   },
   {
     "id": "967bd24cdff2561e02a8842c57d826cc22cc5fdeeed2e322cdf375a862afe6d7",
@@ -6637,7 +7107,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 30 Nov 2026 07:26:35 GMT",
-    "fetchedAt": "2026-11-30T18:13:41.513822+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870520+00:00"
   },
   {
     "id": "37f2d58c9edd34c063aa6b8ee24e42e822ed9236bc77b631bd4fb363a31963d8",
@@ -6670,6 +7140,16 @@
     "fetchedAt": "2026-12-01T13:59:19.099581+00:00"
   },
   {
+    "id": "69694324dd36bb62199cfd0b4eb6fee77f4da3dc7485d91f4a589391cc16a59e",
+    "title": "Indian Air Force Apprenticeship Recruitment 2026: 446 vacancies, application deadline today - The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYWdhRTRteTVkUFdyNTVhcVBVSEFKR0ZnSk93NVA1cUF3MzZpNmVtMGF4NjZuT19aQWRPNWxWMERDemp6d2Uyc0FYekEwYXB5bmRQeXRXMTlHenhPenRSeXFjZFlsOVFiRVRYUXRWVGM0OTZDVjZheVphV0RpUTg2YlhFTmxGOU5sZGJoZFVxdlNNLUVpd0R5cDEwUW9hV29qSW5oTVI0Si1YLWJoaWY3T29rc0tWd2RxWm1ZLWotOWcxY3EyendFWlFFVW03ajdSMFhVRjFJOFRublJqcFNqeDg0ZWduNDI3Z2Fqdk1GY1E1cEtWdWhMNXlB0gH_AUFVX3lxTFBlRGc3MVhnRzhsaFNfZ1R4S0VpNEdKcVlHRHVkbUVvclFYSmdTX0NGRS1SR3lyV29NZGlhT0RNNExwOEJGdjB2VzNtc1Z2TUNvVTVvNDFhTVNaS1VSUlJiZlNES253MGVQRC1ScDdGMmZxQ2Z6S1QwdmhkclZ3bC1rX3d4Z0wteWdQMjhDalV1Z0JMeE8zVGttMXhWRGVjTlFMSXFiRENuZTdXNFVpQm5wWmtSaE1EdjRxcHJnUnJ2R0ZuRVVRd2lWTENVUERhMEtXSS0yLV9oUFZqaFJOa3pidDFtNXJvSnA4UHV0QnRnZzI4TE9IT2Fzd3BxMjVRWQ?oc=5",
+    "description": "Indian Air Force Apprenticeship Recruitment 2026: 446 vacancies, application deadline today The Times of India",
+    "category": "Apprenticeship",
+    "source": "Google News Apprenticeships",
+    "published": "Mon, 30 Nov 2026 02:58:00 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.870469+00:00"
+  },
+  {
     "id": "baf98baf754b16134a2316c0df571149372ef4ce9f86ca3843112adc0716a230",
     "title": "10,000 Govt Jobs Coming in Telangana, Government Plans Major Recruitment Drive - Adda247",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnExWXI0X3RHUEdaSkJBS29hNVhXZzBlTmVNNWRmVDlrOWhqNVRISHMyTlU1Vk14TzZHdHl1VjA1SFFLSXV2ZG1hNUJ3MmdoY3MxU1pUSUJTQWZlNzFYM0t5M1kyRWZ3a1lMT21HYmpJS29PUFpWbnU4ZXlFNHhzblpHX2FJTEFiNUR6LWRKeUNOc1l0bU0yazBYSW1lWVlfSzlqZVY0ZF96SDZ2c2JHZmxVUnBpd0lKY2FYag?oc=5",
@@ -6687,7 +7167,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 29 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268237+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870996+00:00"
   },
   {
     "id": "c80443c7443be202e650e2f2476d4d01da9ee495ad3a9db0302dd030ed63fe2f",
@@ -6707,7 +7187,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 28 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267978+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870795+00:00"
   },
   {
     "id": "fc90bc4c45cec4b34c52b423379f8c5c8628b3fcc1da4c077b7c37f06cbacaf8",
@@ -6727,7 +7207,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 27 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267953+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870741+00:00"
   },
   {
     "id": "d2914912ab7c59c6422f94601f9e50a17cf683e4e42355064639a912f6074585",
@@ -6807,7 +7287,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-11-30T18:13:41.514854+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870866+00:00"
   },
   {
     "id": "d0619bbe5fba81a12839737da20b5d7b584e516b89dbbf3b3b7ff7217108cb2d",
@@ -6847,7 +7327,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 25 Nov 2024 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348638+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897254+00:00"
   },
   {
     "id": "3e95a4cc2566fb9c93e4fa29e0c36ce163d81dadb7ff2b56908dc57fc2356da4",
@@ -6857,7 +7337,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 25 Nov 2024 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349406+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897833+00:00"
   },
   {
     "id": "0671cb399fdae7e34999a277326223670387ce20c8660968ea63d1ea765dd046",
@@ -6877,7 +7357,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Mon, 24 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.866736+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464121+00:00"
   },
   {
     "id": "7cd30fb20db637e4c1b695d3c22a635a5a9cb2255a6892518217e63a2647ce87",
@@ -7127,7 +7607,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268757+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871422+00:00"
   },
   {
     "id": "66eaffca3994624726b2d4a6cc5a7babd0420b67b2d743ce15cacf89623d907d",
@@ -7140,16 +7620,6 @@
     "fetchedAt": "2026-11-30T18:13:40.970698+00:00"
   },
   {
-    "id": "98129d2e36facb6d89b4b68235f947bcfdad243ec89d9299f282722a929f02b7",
-    "title": "Karnataka Govt Jobs 2027: Latest Recruitment, Vacancy, Exam Dates & Apply Online - Careers360",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53dTB6d2NXN192N2s0TzZtQzgyaWFjNzdDMDUzN2YwNkZ0OTN0ZnFsSm84SGNTcFFleUFhczk3UXVVZEVMRm9aMTlkVmRuaWw4U21UNVlIUFR3Q1ppeVFJVU1SYmoxbmhub3c?oc=5",
-    "description": "Karnataka Govt Jobs 2027: Latest Recruitment, Vacancy, Exam Dates & Apply Online Careers360",
-    "category": "Government",
-    "source": "Google News Government Jobs",
-    "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.796915+00:00"
-  },
-  {
     "id": "1df04c4ef99846840ae1275d5c23c11d948e49e023dcaaf1c595fc8012359b98",
     "title": "Scope After BSc Agriculture: Career Options, Jobs and Salary - Shiksha.com",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUzJpd0RpbHNHM210RnFTcmRhMVhUSTVRUGpEVlRVUGJ2d08yWWU4cWxxZTJ6NEpLcmVGT0Q5UlcwTWVSTXMtQlNYMEc5M3dRRTlfUlVKWm4tMjRESm55TDRMNHphOVRvWUVvOEY4UjZQXzdDRFpHRDUzUThOeS1pcg?oc=5",
@@ -7157,7 +7627,17 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349730+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898018+00:00"
+  },
+  {
+    "id": "0261fa2bd8bc179962448823023ce549933eba0e281155f8517bea6f5a64349f",
+    "title": "Layoffs and AI fears: 72% of India's tech workers want to switch careers - Business Standard",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdWlMQmxybTdiMmE3QmJySHB1dHpSSVdpRlNNaFQ0OGVpTmNMY2JJd3VPMk5MRDJaVTFkZU5ONFQ4Zm93aDRIOTZ3S09ucF9ETDZqSGhRQ1hkVEVZdVM3ZkNIUGZMaFFjSHNteW9qRmtUaldjelNRbzFRNllLSHQwNklXOVZ2VmZZV001bGRwSzN2UFFFNnZ3cG1BbURXUGIxb3pRMU50SGdJRFllS0ZRVDZDTEhFbzl2bTlPR2htS29CS0dTek9FVzJIcHRaNjZCWDVQWFRScDMyVjRBbjE4ZWdCZ9IB6AFBVV95cUxPZVhWTUY5c1BjejltYVFCcDFCdFZ2cThlYUlwdVRWaUFKbHdCYzhiNjFzTG0xbV9XT0QyNUl1VXllVUZkcW02VEcyQjZ3U0I0QjM1Tl9UV3hTcG9iM2M4dklPTzBMLW9ETXc0cDg4MkZHMjhReThtYm03NlQ1VHRnZ2JjNUYyRDlJR1BrTDRPNjh1RVdQbzhVZFpERHhrc3FiR2ZFUFIzb1JvV2RJeFBJcDFlVkZfYmdDSXZENkYwTWxXYnU4ZTA0MXVDWFhDV2hYSEU5ZzdFT2pUMUFXb2dhOEwyckl5Nmdn?oc=5",
+    "description": "Layoffs and AI fears: 72% of India's tech workers want to switch careers Business Standard",
+    "category": "Private",
+    "source": "Google News Private Jobs",
+    "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.897357+00:00"
   },
   {
     "id": "5927a13650b9b06f4dddfa81bace765392cba1863622e4f055b51c0498309f05",
@@ -7188,16 +7668,6 @@
     "source": "Google News Private Jobs",
     "published": "Mon, 23 Nov 2026 07:22:42 GMT",
     "fetchedAt": "2026-11-25T01:52:04.868535+00:00"
-  },
-  {
-    "id": "0261fa2bd8bc179962448823023ce549933eba0e281155f8517bea6f5a64349f",
-    "title": "Layoffs and AI fears: 72% of India's tech workers want to switch careers - Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdWlMQmxybTdiMmE3QmJySHB1dHpSSVdpRlNNaFQ0OGVpTmNMY2JJd3VPMk5MRDJaVTFkZU5ONFQ4Zm93aDRIOTZ3S09ucF9ETDZqSGhRQ1hkVEVZdVM3ZkNIUGZMaFFjSHNteW9qRmtUaldjelNRbzFRNllLSHQwNklXOVZ2VmZZV001bGRwSzN2UFFFNnZ3cG1BbURXUGIxb3pRMU50SGdJRFllS0ZRVDZDTEhFbzl2bTlPR2htS29CS0dTek9FVzJIcHRaNjZCWDVQWFRScDMyVjRBbjE4ZWdCZ9IB6AFBVV95cUxPZVhWTUY5c1BjejltYVFCcDFCdFZ2cThlYUlwdVRWaUFKbHdCYzhiNjFzTG0xbV9XT0QyNUl1VXllVUZkcW02VEcyQjZ3U0I0QjM1Tl9UV3hTcG9iM2M4dklPTzBMLW9ETXc0cDg4MkZHMjhReThtYm03NlQ1VHRnZ2JjNUYyRDlJR1BrTDRPNjh1RVdQbzhVZFpERHhrc3FiR2ZFUFIzb1JvV2RJeFBJcDFlVkZfYmdDSXZENkYwTWxXYnU4ZTA0MXVDWFhDV2hYSEU5ZzdFT2pUMUFXb2dhOEwyckl5Nmdn?oc=5",
-    "description": "Layoffs and AI fears: 72% of India's tech workers want to switch careers Business Standard",
-    "category": "Private",
-    "source": "Google News Private Jobs",
-    "published": "Mon, 23 Nov 2026 07:08:17 GMT",
-    "fetchedAt": "2026-11-25T01:52:04.868329+00:00"
   },
   {
     "id": "ba3cf69f689ca0661c87e82b8c2fc80bc2a7a6695d38e82edab77aad51f0f1b4",
@@ -7297,7 +7767,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Mon, 22 Sep 2025 05:39:25 GMT",
-    "fetchedAt": "2026-11-23T17:14:40.474363+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.465158+00:00"
   },
   {
     "id": "7f7c2d183cfe0bce16b856b0ef46c486084d5a9ee4d9f07bda1fcfdc6a5e38e7",
@@ -7307,7 +7777,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Mon, 22 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.867067+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464184+00:00"
   },
   {
     "id": "a04c99320186c98e7d18da5eab9f743a2ae29ea0a0158ad5db6d021e9a09c48d",
@@ -7377,7 +7847,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 21 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349823+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898051+00:00"
   },
   {
     "id": "31ddd0bde75718898f4cdc478f912ed001ab5e81617d15bb2192370a632a2016",
@@ -7387,7 +7857,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Mon, 21 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.940812+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417800+00:00"
   },
   {
     "id": "2d71b2eca8c57958e7951f0441f82b887c6cfda4c7d0f2776ce1300a07e88b01",
@@ -7417,7 +7887,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 20 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350453+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898442+00:00"
   },
   {
     "id": "b5ff131d50842085ed4f475dbf4e8fc840d6255bc51ffceef8fdbdb64e6ad311",
@@ -7427,7 +7897,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Mon, 20 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942178+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418714+00:00"
   },
   {
     "id": "b9ebd9d0f86cbfb344d2fff69cd52f7bfb80ba16f6132c08aa42bc5a3a20825f",
@@ -7477,7 +7947,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Mon, 20 Jul 2026 06:43:56 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.866510+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464073+00:00"
   },
   {
     "id": "f27b872457be7bc09b62eb490a4169ef94b4904d80eb4092ccd08955e87f54cc",
@@ -7487,7 +7957,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Mon, 20 Apr 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.943216+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419437+00:00"
   },
   {
     "id": "dd742b07e8fc899461a473a3fdc70ea1a2fff28e748e75602229e1dc8d14f4a3",
@@ -7527,7 +7997,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 19 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349033+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897541+00:00"
   },
   {
     "id": "84e5215719a57e5cbc29a87a614878d4b279ee2a495efed5fd30cc710765e2dd",
@@ -7587,7 +8057,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 18 Mar 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348713+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897302+00:00"
   },
   {
     "id": "064952a25b3ec1f30cc5f8eefbab5cd5e28c52c6c19f8a4994d295dc5afa86ed",
@@ -7607,17 +8077,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 16 Sep 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350060+00:00"
-  },
-  {
-    "id": "1cbc6731c23b13aa9be53ef652301b91eaa958a8007de6e692eca02bcbd8b154",
-    "title": "West Bengal Jobs 2025-26: Latest Government Recruitment Exams - Careers360",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lRk5UaHU5WURwazNKSThHNm9FNVBJeG1aQTlqdTEyZGlyMVctZWxnRW5zTU55Z2VhOUF5VEhBT1BRVXZ0LTJGa21vbUpTOG9hc1NVVlVIcl9jd1ViN3Z6amNYallxV1R2eG41MQ?oc=5",
-    "description": "West Bengal Jobs 2025-26: Latest Government Recruitment Exams Careers360",
-    "category": "Government",
-    "source": "Google News Government Jobs",
-    "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.796890+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898182+00:00"
   },
   {
     "id": "32f9646010e862d5f80bc923a9690b54da622e78fbddc3f60f50e87530834b03",
@@ -7657,7 +8117,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941452+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418494+00:00"
   },
   {
     "id": "3d81a2d67d66e409d0c15f850169e6ad29de3d9b8c2afaf6b101ea5e5c8c4499",
@@ -7700,6 +8160,16 @@
     "fetchedAt": "2026-11-23T05:30:05.485147+00:00"
   },
   {
+    "id": "2d62f0027d9724254d330a528bcadf6e8ec2b0385ddcf2d09c00627605b29ce3",
+    "title": "IFC Invests in Motilal Oswal Alternates’ Fifth Fund to Help Indian Mid-Market Companies Expand, Create Jobs in Consumer, Financial Services, Life Sciences & Manufacturing - International Finance Corporation (IFC)",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82am4tWVNsdDdnS0JHbUUtdEptTTBPZ1RSejRTYkFmMXoySUVGQms3cUZiS1pDSlVoMGdJMzFseUlaalBySHg4SjktWmhibTNtWGZJ?oc=5",
+    "description": "IFC Invests in Motilal Oswal Alternates’ Fifth Fund to Help Indian Mid-Market Companies Expand, Create Jobs in Consumer, Financial Services, Life Sciences & Manufacturing International Finance Corporation (IFC)",
+    "category": "Private",
+    "source": "Google News Private Jobs",
+    "published": "Mon, 16 Jun 2025 07:00:00 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.897710+00:00"
+  },
+  {
     "id": "80e5e15fc0690f944aedb0fca1b25b81d987508e0d7349d8921522cc5bc71292",
     "title": "Employment Reservation in Indian States: Haryana Labor Regulation in Effect May 1 - India Briefing",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdEJpTHZrcjNjZU9GQUlmNWtKUV9yaW91aHN1VG5rNDl6TUpqTF9waHVUQ0E4aWhCb2JNdWNhWGp5MmtvQ0ZRMHd5Y1BHNHZIN0ZzTFpLWndkX19raDMzbjdvQmZPVXRfSnlrYm5wa0dtQkw5YUtnMUYyOWY3NG16c2FUdWN1dzVQTWU3WEI2alA3RVFkWVlfc2xxUmlOQmF6Slg3TUp0VXBBa2dPZHRWYTJBTlgydlFMX2NoLTBWbmN4VHlJMDFF?oc=5",
@@ -7707,7 +8177,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 15 Mar 2021 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349480+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897900+00:00"
   },
   {
     "id": "e42f47d51e4562420a739f539a1304ce4d6fea97742ad367afcadfc8abd6aaad",
@@ -7717,7 +8187,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Mon, 14 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941542+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418257+00:00"
   },
   {
     "id": "c34c33348b2d8acca3fa7c3052282e21f45d757388d9d815bd98ce821fa91796",
@@ -7737,7 +8207,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 14 Oct 2024 08:14:46 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268627+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871280+00:00"
   },
   {
     "id": "7e0360bbb89cfe47178cb44496f69a83545b308c801e961f1b244f65fd3dd112",
@@ -7747,7 +8217,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 14 Feb 2022 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349706+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898002+00:00"
   },
   {
     "id": "2bb48bc6b60a11f0ce3410ce8e0e3d72c0afe1375b3f9a43aa99ead7b1be616c",
@@ -7787,7 +8257,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 12 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350264+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898313+00:00"
   },
   {
     "id": "cf96cd964fe56568b0ff33971ae933b9b3ec71b52201f820d78f8b9aacecf723",
@@ -7817,7 +8287,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Mon, 11 Nov 2024 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.795379+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464138+00:00"
   },
   {
     "id": "d5471c16b74bf902a93498992463fc4637761c53dad7f48805520010e72583d1",
@@ -7827,7 +8297,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 11 Nov 2024 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349245+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897741+00:00"
   },
   {
     "id": "ed5f9c5a43c66ecf23d1cbc676e4a011b487d13cb358c4dbd11875239d92c596",
@@ -7887,7 +8357,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Mon, 09 Sep 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.795668+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464307+00:00"
   },
   {
     "id": "3d64ab63e172b5cf18f7617bb7f6452c6d5be4403fc685726da94096b7d760e0",
@@ -7917,7 +8387,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Mon, 09 Mar 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941308+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418150+00:00"
   },
   {
     "id": "9b1504c5ed09932264c0917dbe4146456eec8e382f17e9e947124fac39a501c6",
@@ -7967,7 +8437,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 06 Oct 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348799+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897467+00:00"
   },
   {
     "id": "7174472219698cc313fe3625a0bbef3c4eefe7f74c1303be132a6680b126459d",
@@ -7987,7 +8457,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 06 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268138+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870947+00:00"
   },
   {
     "id": "12c31fcd8b438e11270d401c11fc46d14066a5916592c8bbff69703158d64c7b",
@@ -8007,7 +8477,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Mon, 06 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941339+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418169+00:00"
   },
   {
     "id": "0c2e12abfd0ecb75aa38328fe60cfbced99704db34725b3e70da159a124c677f",
@@ -8017,7 +8487,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 06 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.269025+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871623+00:00"
   },
   {
     "id": "51c497a254b241e031b5d6dbaadfdfbef0d8a79db768ba0777114c4f3c2a63ec",
@@ -8037,7 +8507,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Mon, 05 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.943136+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419338+00:00"
   },
   {
     "id": "a2cd62ef203c37079788df22851093d37fa8cb16c32fb7fa13ae11e602eb4971",
@@ -8087,17 +8557,17 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 04 Aug 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348852+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897509+00:00"
   },
   {
     "id": "568fe9988da4ff614597f2facf0b46e2bdec27acf2e6b423842392b5dd1e0d05",
-    "title": "NHRC, India’s two-week Online Short -Term Internship Programme begins - पीआईबी",
+    "title": "NHRC, India’s two-week Online Short -Term Internship Programme begins - www.pib.gov.in",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xdnNPSE5yeXR6VXZVQmZqam5HZFpjVlEzS2dWczVZNGZyejBBSlIwMExXMTV3ajdjcmhhckhfRHZYd0J4UFhkVjNlWWhNc29yTkF3ME40ODgydmkyNDJZNUpxcmFJR19PbnU4eElpOVZ4MDhOM3VrQzF5NA?oc=5",
-    "description": "NHRC, India’s two-week Online Short -Term Internship Programme begins पीआईबी",
+    "description": "NHRC, India’s two-week Online Short -Term Internship Programme begins www.pib.gov.in",
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Mon, 03 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941124+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417975+00:00"
   },
   {
     "id": "e9e18c23effad83b091be16f9517d0a2b9e585704754546f953ebc68ab7e4ace",
@@ -8107,7 +8577,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 02 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.269107+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871641+00:00"
   },
   {
     "id": "2b8643d10b5ea6ac8ef950b094743f6a66774a5a8775e45fba3e1dc4faa17166",
@@ -8117,7 +8587,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Mon, 02 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-11-27T16:02:00.355227+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871456+00:00"
   },
   {
     "id": "d1a97f8f31dae4215ad017e0c6b7acbe7a534690c2faeeac9cf7ff4b2a87f1c9",
@@ -8127,7 +8597,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Mon, 02 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348428+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897102+00:00"
   },
   {
     "id": "0f342abb23891ce9a2bb17c63ba72a0b60b1d8251f6ad35835bb82f5a0cd150d",
@@ -8197,7 +8667,27 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Mon, 02 Feb 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.795591+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464269+00:00"
+  },
+  {
+    "id": "792c8cbd795d996cdc4c62013fc98ab3fc086b08c3925923411f4aaac5bae5d4",
+    "title": "ECIL Apprentice Recruitment 2025 Notification Out for 412 Vacancies - Career Power",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDX1VPQ3ZGQzlKZGhMZEk0dnY3UjJvdE1yWnFGdG5ZWVdPZUZhT05sSmcyTjFMYkc0U0pUUTg1Q0l5M1ZOR2tmUHIwT3cyNE4yeUJlVnpfNHFsRWpoa3UxdlNUUllwUm1hcG0tNVlac1VpZw?oc=5",
+    "description": "ECIL Apprentice Recruitment 2025 Notification Out for 412 Vacancies Career Power",
+    "category": "Apprenticeship",
+    "source": "Google News Apprenticeships",
+    "published": "Mon, 01 Sep 2025 07:00:00 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.871790+00:00"
+  },
+  {
+    "id": "98129d2e36facb6d89b4b68235f947bcfdad243ec89d9299f282722a929f02b7",
+    "title": "Karnataka Govt Jobs 2027: Latest Recruitment, Vacancy, Exam Dates & Apply Online - Careers360",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53dTB6d2NXN192N2s0TzZtQzgyaWFjNzdDMDUzN2YwNkZ0OTN0ZnFsSm84SGNTcFFleUFhczk3UXVVZEVMRm9aMTlkVmRuaWw4U21UNVlIUFR3Q1ppeVFJVU1SYmoxbmhub3c?oc=5",
+    "description": "Karnataka Govt Jobs 2027: Latest Recruitment, Vacancy, Exam Dates & Apply Online Careers360",
+    "category": "Government",
+    "source": "Google News Government Jobs",
+    "published": "Mon, 01 Sep 2025 05:59:13 GMT",
+    "fetchedAt": "2026-12-03T19:17:22.465174+00:00"
   },
   {
     "id": "8d5806cd3df969c99fe926228fe305b55d1b5eb632e32724d0ed3ff55838c619",
@@ -8227,7 +8717,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Mon, 01 Jun 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.940845+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417823+00:00"
   },
   {
     "id": "3c8bf1d286ef3dda7a09f4f355398e3e026275b1ace1ada4ae4fcf1413185dfe",
@@ -8247,7 +8737,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Fri, 31 May 2024 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350514+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898480+00:00"
   },
   {
     "id": "13b4270b22b37e27dd23be8cc0db6e343162e75a570aaf692db52766cf94f27f",
@@ -8257,7 +8747,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Fri, 31 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268168+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870931+00:00"
   },
   {
     "id": "632f05fae8a5f7448faf830c4f60d856ece56f828e558455d9479bab8e141a91",
@@ -8267,7 +8757,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 31 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942468+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418925+00:00"
   },
   {
     "id": "b17fcbd2b61a2815499ba3de0ab28fd5ec987b0a1414dbeb3eae53eecccd3951",
@@ -8277,7 +8767,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 31 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941956+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418582+00:00"
   },
   {
     "id": "4d437e044f1b805947e8c9fe58395da02342d0f39b2e1573b69b6f595576874e",
@@ -8377,7 +8867,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.269187+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871725+00:00"
   },
   {
     "id": "609f0d98acffbc3f7362032b1b05817f329c989f77219d94c72a27b0722574eb",
@@ -8387,7 +8877,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.866662+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464154+00:00"
   },
   {
     "id": "caf734216684dab7a47158a02ede2dc6d6afb121e4932579351bb29cc81fc20e",
@@ -8407,7 +8897,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Fri, 30 Jun 2023 10:31:46 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.797212+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.465268+00:00"
   },
   {
     "id": "64444d05d33a473e06bfa395cc75394ca963ce1328a387864c48e7f9b4f115b0",
@@ -8447,7 +8937,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 29 May 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941618+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418340+00:00"
   },
   {
     "id": "523364903f6006f57c01c78baf02de840102cd8e41b718f242eee70022daf733",
@@ -8507,7 +8997,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Fri, 29 Aug 2025 09:43:30 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.797136+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.465106+00:00"
   },
   {
     "id": "2b5b87127cb5840f6c55f636defaed77e618a86e565f972e25b5806f0f5ad790",
@@ -8527,7 +9017,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 28 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.943293+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419455+00:00"
   },
   {
     "id": "5e091e993313c5d1f1055982b1b8cb3dea6822e0881e87ffca1ee4daabc7e810",
@@ -8547,7 +9037,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 27 Nov 2026 15:37:58 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.940565+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417602+00:00"
   },
   {
     "id": "1e9bf8cfeb5dbbba00137530317ea7bed1ba4c62a05f09b718c92983599bd97c",
@@ -8557,7 +9047,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 27 Nov 2026 15:26:33 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.940900+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418189+00:00"
   },
   {
     "id": "6453cbf70de4d03040c0126e1de2cc0b06fff40e01d069661a425e1f1730c3df",
@@ -8677,7 +9167,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 27 Nov 2026 10:30:41 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.940689+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417711+00:00"
   },
   {
     "id": "72f057344cddd698ea75f4296e0de8409ea0695c2266ebe348774aa392f11c05",
@@ -8694,10 +9184,10 @@
     "title": "BHEL Graduate Apprentice Recruitment 2026 – Apply Online for 30 Posts - FreeJobAlert.Com",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSUFqX01saV9lalBLdkMxcEhiamZUdnVybGUzdGNRUGVHVDNOd1hIcUc0Q1R4bzc2SzdTejZ1b3NlZHFCRllZR2tzM21ZZW9NVDVFeWhwU0ZxS3lEN1F2dXpQUmhTallsOFNrN1FyOFU3ZkI1aHkydWRLZDVjOFJMT21XZzh4UzFnYWQ4NTluSFQ?oc=5",
     "description": "BHEL Graduate Apprentice Recruitment 2026 – Apply Online for 30 Posts FreeJobAlert.Com",
-    "category": "Government",
-    "source": "Google News Government Jobs",
+    "category": "Apprenticeship",
+    "source": "Google News Apprenticeships",
     "published": "Fri, 27 Nov 2026 08:10:54 GMT",
-    "fetchedAt": "2026-11-28T14:58:06.567321+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871439+00:00"
   },
   {
     "id": "efbefd0caf8b431d005e99c09d72757d1db2b08f69c8b99d653db1274a46334a",
@@ -8708,16 +9198,6 @@
     "source": "Google News Government Jobs",
     "published": "Fri, 27 Nov 2026 08:10:38 GMT",
     "fetchedAt": "2026-11-29T14:57:51.601045+00:00"
-  },
-  {
-    "id": "12958764797d2d56a451bf89054ab6066de57e16dc2289f779824306be264c5a",
-    "title": "Government Jobs in Rajasthan 2026 - Police Jobs, Teaching Jobs Recruitment - Careers360",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XQzRSbTJaUHlBb1I1eDI2UzJlaU0wSUl0eFQyNXgtV3NvR2hRWWJOYWdmSHpaclBhWS1fME1wSFFTOU81SV9GT2tZbU9lbzd3MEZoWGtUeC1FaVYyenpPSFc2LWVrX3E5Qnc?oc=5",
-    "description": "Government Jobs in Rajasthan 2026 - Police Jobs, Teaching Jobs Recruitment Careers360",
-    "category": "Government",
-    "source": "Google News Government Jobs",
-    "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-01T13:59:17.796444+00:00"
   },
   {
     "id": "2a66335db154b8bfd34f83c2b96508e3cc9a8e909a33819a7979426640951940",
@@ -8787,7 +9267,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Fri, 27 Nov 2020 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350425+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898424+00:00"
   },
   {
     "id": "2346aa2f357c90a81b1ce3df0f479de0b6de078b1a9fe82242d73883e1683702",
@@ -8807,7 +9287,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Fri, 26 Dec 2025 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.269210+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871743+00:00"
   },
   {
     "id": "7ca6602eea83f1bf9b75bd7cdc612ad0ce587647073409265ab60db5fefd943d",
@@ -8817,7 +9297,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Fri, 25 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.866806+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464217+00:00"
   },
   {
     "id": "76454d920b8e7873859831d6e73cf3483ca833e88973eb1411533c6657afedda",
@@ -8827,7 +9307,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 25 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941066+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417940+00:00"
   },
   {
     "id": "054e50112d0a68fc050a53b6d4731fc0a38b0ed6c267e00d912d1abed08cb4f3",
@@ -8837,7 +9317,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 24 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942937+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419249+00:00"
   },
   {
     "id": "0c30c55b9c0ebff3e8992ff296c7c0ec45400acc3dedc6168ef21543a4f7a4af",
@@ -8847,7 +9327,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Fri, 24 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.348772+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897321+00:00"
   },
   {
     "id": "897f33f8ee3b9f405452cde6d78f49703ad859126fe73c51429ef1f10687e543",
@@ -8907,7 +9387,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Fri, 21 Jan 2022 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268601+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871297+00:00"
   },
   {
     "id": "9bbbd1a26a7ab36429c0e9a024484d5fd21de99aee875155f60de1cb9f3cb6aa",
@@ -9197,7 +9677,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267861+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870686+00:00"
   },
   {
     "id": "75234defd2c79284b0e30ebb266eeeebe26a1715e526fa8f7f870f87f2a248d4",
@@ -9218,6 +9698,16 @@
     "source": "Google News Internships",
     "published": "Fri, 20 Nov 2026 08:00:00 GMT",
     "fetchedAt": "2026-12-02T14:51:35.941723+00:00"
+  },
+  {
+    "id": "052897bdd9f393e278d19171d5d7bdf27ac35c5a6f23e7749d7e43b188c01972",
+    "title": "NeGD winter internship 2026 for non-technical students: 12 posts, Rs 15,000 monthly stipend, eligibility, roles, and how to apply by 20 November - Education Times",
+    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPUnY4YUNRbXBETUJHLXRRTjV1WUEwS21qUEl6bmk0a09JOGQ1MXpmX0tWbXBFZ2VoVVJTQjJ4SUlVX3hnMEgwd3QyRHVPMXE5c09uTnZOVV80NFQ5TTdmd1J3QjJhME5lTFU2VFl5eGhPVmRleWFLZTRqTXlPQVZfNlNlNG9Da1VPUjdLWDEwZFBQRDZ1V0dsUnp0elhPNUF1LVFic2hXeWhmRC1hTDJ5Ui0tVHNKNHlBaXdKRHFlbTBYdkZnUTBaTDgxV2FmUDFScHZ3NGljMXdtQmtqMXVReDR0TlVkYzYxeS1PWm42UGhISVlkeHJCeTBnRGJwcFRwLXV4VFpKcDBzZ2lDTXQyMkVTaUk4cmpwRk8zc2VxRk5odGpwb3dz?oc=5",
+    "description": "NeGD winter internship 2026 for non-technical students: 12 posts, Rs 15,000 monthly stipend, eligibility, roles, and how to apply by 20 November Education Times",
+    "category": "Internship",
+    "source": "Google News Internships",
+    "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+    "fetchedAt": "2026-12-03T19:17:23.418120+00:00"
   },
   {
     "id": "4661c7198a9eafa2533ede66256632ef56883975e9b1d0c7931ca13ff697d8c4",
@@ -9387,7 +9877,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 19 Jun 2026 10:32:51 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942254+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418839+00:00"
   },
   {
     "id": "4b6313ddb1498d164da231422545b3a67e4035d16d705c5dcd117ec3fe4f88d5",
@@ -9397,7 +9887,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Fri, 19 Dec 2025 10:23:04 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268512+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871219+00:00"
   },
   {
     "id": "a6805e3ddd5d8a7c2d7f5580fc6d31ceb8a1ec37de60aec65074f2a8b1edeabc",
@@ -9437,7 +9927,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 17 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-11-30T05:55:05.027261+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419473+00:00"
   },
   {
     "id": "d83dd961303d0a65dc8245832767788721b37f667294e7d6262181f5c5f131e5",
@@ -9447,7 +9937,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Fri, 17 Jul 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.350026+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898166+00:00"
   },
   {
     "id": "7f7cc8f281700ec126ec744bb4fd35e101e571db6190adaa3d0ee40dc88c5f0d",
@@ -9477,7 +9967,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941833+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418530+00:00"
   },
   {
     "id": "9ba44a0535ff974c776bd884f58f69b0e24d935f1248ab15b93066b45ca21a3f",
@@ -9497,7 +9987,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Fri, 15 Aug 2025 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349954+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.898122+00:00"
   },
   {
     "id": "b50d0c690b1136108a905890a2a9ae38151a9b9d993080f53970019572e4a617",
@@ -9507,7 +9997,7 @@
     "category": "Private",
     "source": "Google News Private Jobs",
     "published": "Fri, 14 Nov 2025 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.349271+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.897773+00:00"
   },
   {
     "id": "16fe563c963b98f4cad366a8e19ca1230e804e0d4ee91355ccb83e242b8f4523",
@@ -9517,7 +10007,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 14 Aug 2026 08:20:24 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.941885+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418548+00:00"
   },
   {
     "id": "db02c2c42835e7e0798daf5cb2ebd44e8195307afec8ee061a715147952872a8",
@@ -9527,7 +10017,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 14 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.940739+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.417726+00:00"
   },
   {
     "id": "161d1033e66b716a34c0451c6648d7652eeb7956444e3bc3c024d2193d541e17",
@@ -9577,7 +10067,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.268786+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.871476+00:00"
   },
   {
     "id": "3919e957f5cc2b9be917e55f6c2b257640369ed0e6cb4e37ad008390be5b5f7c",
@@ -9597,7 +10087,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 13 Mar 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.942068+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.418637+00:00"
   },
   {
     "id": "fd5eaebf7b4c37682f12f08c18ef775c53f54240f28e82e1e2d027a24a507ccb",
@@ -9617,7 +10107,7 @@
     "category": "Apprenticeship",
     "source": "Google News Apprenticeships",
     "published": "Fri, 13 Feb 2026 08:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:36.267795+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.870629+00:00"
   },
   {
     "id": "a2a8953be3bb6aaaab59718a924874dafa85bfa62a86533255cef9c83e48dcbc",
@@ -9677,7 +10167,7 @@
     "category": "Internship",
     "source": "Google News Internships",
     "published": "Fri, 11 Sep 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:35.943162+00:00"
+    "fetchedAt": "2026-12-03T19:17:23.419401+00:00"
   },
   {
     "id": "a5ac009bcd1003de45e806351d67a90c33f0060b3f98d1d01cd2d8f6cb9851ad",
@@ -9807,7 +10297,7 @@
     "category": "Government",
     "source": "Google News Government Jobs",
     "published": "Fri, 07 Aug 2026 07:00:00 GMT",
-    "fetchedAt": "2026-12-02T14:51:34.867019+00:00"
+    "fetchedAt": "2026-12-03T19:17:22.464255+00:00"
   },
   {
     "id": "cdc3bec5e5f39f40ec1720d8d07a72861f3000d50f1e0385d66a65f5f4850e1d",
